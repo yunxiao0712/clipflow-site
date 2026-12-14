@@ -1,1 +1,187 @@
-<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="ClipFlow — 复制过的，随时找回。"><title>复制过的，随时找回。 · ClipFlow</title><link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="favicon.png"></head><body><header><a href="index-zh.html"><strong>ClipFlow</strong></a><nav aria-label="导航"><a href="privacy-zh.html">隐私</a><a href="support-zh.html">支持</a><a href="index.html" lang="en">English</a></nav></header><main><h1>复制过的，随时找回。</h1><p>ClipFlow 是 Mac 状态栏中的剪贴板历史工具。保存文字、图片和文件引用，通过搜索、自定义标题、收藏和归档找回常用内容。</p><h2>⌘⇧V</h2><p>按快捷键打开，选中卡片，再次复制。历史默认保存在本机，无需单独注册 ClipFlow 账号。Plus 可由你选择开启 Mac 之间的 iCloud 同步。</p><p>需要 macOS 13 或更新版本。App Store 下载链接将在正式发布后补充。</p><section><h2>ClipFlow Plus</h2><p>Plus 提供月付、年付和买断，三种方式均包含更多历史容量、不限收藏与标签和可选 iCloud 同步。购买随正式 App Store 版本开放；实际价格、销售地区及可用时间以 App 内购买页为准。</p></section><p><small>本网站使用 GitHub Pages 托管；访问请求信息的处理参见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</small></p></main><footer>ClipFlow · WANG JIACHEN</footer></body></html>
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="用 ClipFlow 管理 Mac 剪贴板历史。 按 ⌘⇧V，找回文字、图片、代码和文件。">
+  <meta name="color-scheme" content="light dark">
+  <title>复制过的，随时找回。 · ClipFlow</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <script src="site.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="home.js"></script>
+</head>
+<body id="top" class="index">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.45 7.1.96-5.2 4.96 1.3 7.05-6.3-3.4-6.3 3.4L7 14.37 1.8 9.4l7.1-.96z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="15" rx="2.5"/><path d="M8 7V5a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-2"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 1 1 9 0"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14a9 9 0 0 1-10.9-11A9.2 9.2 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="magnifier" viewBox="0 0 24 24"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="stack" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8Z M2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+    <symbol id="plane" viewBox="0 0 24 24"><path d="m3 8 1-2 9 2 4-4q3-3 4-1t-1 4l-4 4 2 9-2 1-4-7-4 4v3l-1 1-2-3-3-2 1-1h3l4-4Z"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="M3 21 6 7l10 2 1 9Z M3 21l7-7M13 6l3-3 6 6-3 3"/></symbol>
+    <symbol id="braces" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 3l-4 18"/></symbol>
+    <symbol id="cloud" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1-.7-9.95A7 7 0 0 1 19 10a4.5 4.5 0 0 1-.5 9Z"/></symbol>
+  </svg>
+  <header>
+    <nav class="wrap" aria-label="导航">
+      <a href="index-zh.html" class="brand"><img src="support/clipflow.png" width="46" height="46" alt="">ClipFlow</a>
+      <div class="sections" id="sections">
+        <a href="index-zh.html" aria-current="page">产品概览</a>
+        <a href="support-zh.html">帮助与支持</a>
+        <a href="privacy-zh.html">隐私政策</a>
+      </div>
+      <div class="actions">
+        <a href="index.html" lang="en" class="locale"><svg aria-hidden="true"><use href="#globe"/></svg>English</a>
+        <button type="button" hidden class="theme" data-dark="切换至深色模式" data-light="切换至浅色模式">
+          <svg class="sun" aria-hidden="true"><use href="#sun"/></svg>
+          <svg class="moon" aria-hidden="true"><use href="#moon"/></svg>
+        </button>
+        <a class="button" href="support-zh.html#contact" aria-label="联系支持"><svg aria-hidden="true"><use href="#mail"/></svg>联系支持</a>
+        <button type="button" hidden class="menu" aria-controls="sections" aria-expanded="false" aria-label="导航">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+
+      <h1 id="headline">复制过的，<span>随时找回。</span></h1>
+      <p class="intro">用 ClipFlow 管理 Mac 剪贴板历史。
+按 ⌘⇧V，找回文字、图片、代码和文件。</p>
+      <div class="hero-actions">
+        <a class="button" href="https://apps.apple.com/app/id6826101787"><svg aria-hidden="true"><use href="#download"/></svg>在 Mac App Store 下载</a>
+        <a href="support-zh.html#guides">功能指南<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+      </div>
+      <div class="library" role="region" aria-label="ClipFlow 示例卡片架">
+        <div class="library-bar">
+          <div class="brand"><img src="support/clipflow.png" width="40" height="40" alt="">ClipFlow</div>
+          <label hidden>
+            <svg aria-hidden="true"><use href="#magnifier"/></svg>
+            <input type="search" placeholder="搜索示例卡片" aria-label="搜索示例卡片" autocomplete="off" spellcheck="false">
+          </label>
+          <a class="keys" href="support-zh.html#shortcuts" aria-label="快捷键"><kbd>⌘</kbd><kbd>⇧</kbd><kbd>V</kbd></a>
+        </div>
+        <div class="filters" role="group" aria-label="筛选示例卡片" hidden>
+          <button data-filter="" aria-pressed="true"><svg aria-hidden="true"><use href="#stack"/></svg>全部</button>
+          <button data-filter="favorites" aria-pressed="false"><svg aria-hidden="true"><use href="#star"/></svg>收藏</button>
+          <button data-filter="travel" aria-pressed="false"><svg aria-hidden="true"><use href="#plane"/></svg>旅行</button>
+          <button data-filter="design" aria-pressed="false"><svg aria-hidden="true"><use href="#pen"/></svg>设计</button>
+          <button data-filter="code" aria-pressed="false"><svg aria-hidden="true"><use href="#braces"/></svg>代码</button>
+        </div>
+        <div class="examples">
+        <a href="support-zh.html#recall" aria-label="代码 · 复制与粘贴" class="clip code" data-tags="code">
+          <div class="clip-head">
+            <i class="editor">&lt;/&gt;</i>
+            <div><b>代码</b>VS Code</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <code><em>const</em> trip = {<br>&nbsp; to: <s>'Tokyo'</s>,<br>&nbsp; days: <strong>7</strong>,<br>&nbsp; night: <strong>true</strong><br>}</code>
+          <div class="meta">8 分钟前<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support-zh.html#organize" aria-label="东京行程 · 收藏与标签" class="clip list" data-tags="favorites travel">
+          <div class="clip-head">
+            <i class="notes"></i>
+            <div><b>东京行程</b>备忘录</div>
+            <svg class="favorite"><use href="#star"/></svg>
+          </div>
+          <ul><li>预订展览门票</li><li>逛代官山书店</li><li>拍摄东京夜景</li></ul>
+          <div class="meta">3 分钟前<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support-zh.html#images" aria-label="东京夜景 · 图片文字识别" class="clip photo" data-tags="travel design">
+          <div class="clip-head">
+            <i class="photos"></i>
+            <div><b>东京夜景</b>照片</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <img src="support/tokyo.webp" width="660" height="440" alt="">
+          <div class="meta">刚刚<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support-zh.html#search" aria-label="颜色 · 搜索与筛选" class="clip color" data-tags="design">
+          <div class="clip-head">
+            <i class="figma"><span></span></i>
+            <div><b>颜色</b>Figma</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <div class="swatch"><b>#4285FF</b></div>
+          <div class="meta">1 分钟前<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support-zh.html#files" aria-label="文件 · 文件卡片为什么无法再次复制？" class="clip file" data-tags="travel">
+          <div class="clip-head">
+            <i class="finder"><span></span></i>
+            <div><b>文件</b>Finder</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <div class="document"><span>PDF</span>东京旅行手册.pdf</div>
+          <div class="meta">5 分钟前<svg><use href="#copy"/></svg></div>
+        </a>
+          <div class="no-clips" hidden><p role="status">没有符合条件的示例卡片</p><button>显示全部</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap features" aria-label="功能指南">
+      <div class="feature-text">
+        <h2>记得一点，就能找到。</h2>
+        <div class="feature">
+          <button hidden aria-pressed="true" aria-controls="preview-search">搜索与筛选</button>
+          <p>想找上周从 Safari 复制的链接？按来源 App、内容类型和日期一起筛选。</p>
+          <a href="support-zh.html#search">搜索与筛选 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="feature">
+          <button hidden aria-pressed="false" aria-controls="preview-images">图片文字识别</button>
+          <p>只记得截图中的一行字？直接搜这几个字。ClipFlow 在 Mac 上识别图片文字。</p>
+          <a href="support-zh.html#images">图片文字识别 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="feature">
+          <button hidden aria-pressed="false" aria-controls="preview-organize">收藏与标签</button>
+          <p>给常用回复加星标，为每个项目建一个标签。一次选中多张卡片，就能一起整理。</p>
+          <a href="support-zh.html#organize">收藏与标签 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="previews">
+        <div id="preview-search"><img src="support/search-zh-light.webp" data-themed alt="同时按链接、Safari 和近七天筛选出咖啡地图" loading="lazy"></div>
+        <div id="preview-images"><img src="support/images-zh-light.webp" data-themed alt="在搜索栏输入 STUDIO 24，找到包含这段文字的图片" loading="lazy"></div>
+        <div id="preview-organize"><img src="support/organize-zh-light.webp" data-themed alt="ClipFlow 收藏中带有工作标签的模板和检查清单" loading="lazy"></div>
+      </div>
+    </section>
+    <section class="wrap benefits" aria-label="存储与同步">
+      <div>
+        <svg aria-hidden="true"><use href="#stack"/></svg>
+        <h2>默认保存在 Mac 上</h2>
+        <p>无需注册 ClipFlow 账户。你可以随时暂停记录、排除指定 App，或导出本机备份。</p>
+        <a href="privacy-zh.html">隐私政策<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+      </div>
+      <div>
+        <svg aria-hidden="true"><use href="#cloud"/></svg>
+        <h2>ClipFlow Plus</h2>
+        <p>扩充历史容量，不限收藏与标签。还可以手动开启 iCloud 同步，在多台 Mac 之间接着用。</p>
+        <a href="support-zh.html#plus">了解免费版与 Plus<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+      </div>
+    </section>
+    <section class="wrap contact">
+      <img src="support/clipflow.png" alt="" width="84" height="84">
+      <h2>下一次复制，从这里开始。</h2>
+      <p>免费使用，提供可选的 Plus 月付、年付和买断。需要 macOS 13 或更新版本。</p>
+      <a class="button" href="https://apps.apple.com/app/id6826101787"><svg aria-hidden="true"><use href="#download"/></svg>在 Mac App Store 下载</a>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div>
+      <span>© ClipFlow · WANG JIACHEN</span>
+      <a href="index-zh.html">产品概览</a>
+      <a href="support-zh.html">帮助与支持</a>
+      <a href="privacy-zh.html">隐私政策</a>
+      <a href="https://apps.apple.com/app/id6826101787">在 Mac App Store 查看<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+    <small>本网站使用 GitHub Pages 托管。访问请求信息的处理参见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</small>
+  </footer>
+</body>
+</html>

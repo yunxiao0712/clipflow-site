@@ -1,1 +1,186 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="ClipFlow — Keep what you copy within reach."><title>Keep what you copy within reach. · ClipFlow</title><link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="favicon.png"></head><body><header><a href="index.html"><strong>ClipFlow</strong></a><nav aria-label="Navigation"><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="index-zh.html" lang="zh-Hans">简体中文</a></nav></header><main><h1>Keep what you copy within reach.</h1><p>ClipFlow is a clipboard history app in your Mac menu bar. Keep text, images and file references, then find them through search, custom titles, favorites and pinboards.</p><h2>⌘⇧V</h2><p>Open with a shortcut, select a clip, and copy it again. History is local by default, with no separate ClipFlow account required. Plus offers optional iCloud sync between Macs.</p><p>Requires macOS 13 or later. An App Store download link will be added after release.</p><section><h2>ClipFlow Plus</h2><p>Plus offers monthly, yearly and lifetime options with the same features: larger history, unlimited favorites and tags, and optional iCloud sync. Purchases open with the App Store release; the in-app purchase page shows current prices, regions and availability.</p></section><p><small>This website uses GitHub Pages hosting. Request metadata is handled under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</small></p></main><footer>ClipFlow · WANG JIACHEN</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ClipFlow keeps your clipboard history on Mac. Press ⌘⇧V to find a note, a screenshot or a file you copied last week.">
+  <meta name="color-scheme" content="light dark">
+  <title>Your clipboard, within reach. · ClipFlow</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <script src="site.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="home.js"></script>
+</head>
+<body id="top" class="index">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.45 7.1.96-5.2 4.96 1.3 7.05-6.3-3.4-6.3 3.4L7 14.37 1.8 9.4l7.1-.96z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="15" rx="2.5"/><path d="M8 7V5a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-2"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 1 1 9 0"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14a9 9 0 0 1-10.9-11A9.2 9.2 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="magnifier" viewBox="0 0 24 24"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="stack" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8Z M2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+    <symbol id="plane" viewBox="0 0 24 24"><path d="m3 8 1-2 9 2 4-4q3-3 4-1t-1 4l-4 4 2 9-2 1-4-7-4 4v3l-1 1-2-3-3-2 1-1h3l4-4Z"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="M3 21 6 7l10 2 1 9Z M3 21l7-7M13 6l3-3 6 6-3 3"/></symbol>
+    <symbol id="braces" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 3l-4 18"/></symbol>
+    <symbol id="cloud" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1-.7-9.95A7 7 0 0 1 19 10a4.5 4.5 0 0 1-.5 9Z"/></symbol>
+  </svg>
+  <header>
+    <nav class="wrap" aria-label="Navigation">
+      <a href="index.html" class="brand"><img src="support/clipflow.png" width="46" height="46" alt="">ClipFlow</a>
+      <div class="sections" id="sections">
+        <a href="index.html" aria-current="page">Overview</a>
+        <a href="support.html">Help &amp; Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <div class="actions">
+        <a href="index-zh.html" lang="zh-Hans" class="locale"><svg aria-hidden="true"><use href="#globe"/></svg>简体中文</a>
+        <button type="button" hidden class="theme" data-dark="Switch to dark mode" data-light="Switch to light mode">
+          <svg class="sun" aria-hidden="true"><use href="#sun"/></svg>
+          <svg class="moon" aria-hidden="true"><use href="#moon"/></svg>
+        </button>
+        <a class="button" href="support.html#contact" aria-label="Contact support"><svg aria-hidden="true"><use href="#mail"/></svg>Contact support</a>
+        <button type="button" hidden class="menu" aria-controls="sections" aria-expanded="false" aria-label="Navigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+
+      <h1 id="headline">Your clipboard, <span>within reach.</span></h1>
+      <p class="intro">ClipFlow keeps your clipboard history on Mac. Press ⌘⇧V to find a note, a screenshot or a file you copied last week.</p>
+      <div class="hero-actions">
+        <a class="button" href="https://apps.apple.com/app/id6826101787"><svg aria-hidden="true"><use href="#download"/></svg>Download on the Mac App Store</a>
+        <a href="support.html#guides">Feature guides<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+      </div>
+      <div class="library" role="region" aria-label="ClipFlow sample clipboard">
+        <div class="library-bar">
+          <div class="brand"><img src="support/clipflow.png" width="40" height="40" alt="">ClipFlow</div>
+          <label hidden>
+            <svg aria-hidden="true"><use href="#magnifier"/></svg>
+            <input type="search" placeholder="Search clips" aria-label="Search clips" autocomplete="off" spellcheck="false">
+          </label>
+          <a class="keys" href="support.html#shortcuts" aria-label="Shortcuts"><kbd>⌘</kbd><kbd>⇧</kbd><kbd>V</kbd></a>
+        </div>
+        <div class="filters" role="group" aria-label="Filter sample clips" hidden>
+          <button data-filter="" aria-pressed="true"><svg aria-hidden="true"><use href="#stack"/></svg>All</button>
+          <button data-filter="favorites" aria-pressed="false"><svg aria-hidden="true"><use href="#star"/></svg>Favorites</button>
+          <button data-filter="travel" aria-pressed="false"><svg aria-hidden="true"><use href="#plane"/></svg>Travel</button>
+          <button data-filter="design" aria-pressed="false"><svg aria-hidden="true"><use href="#pen"/></svg>Design</button>
+          <button data-filter="code" aria-pressed="false"><svg aria-hidden="true"><use href="#braces"/></svg>Code</button>
+        </div>
+        <div class="examples">
+        <a href="support.html#recall" aria-label="Code · Copy and paste" class="clip code" data-tags="code">
+          <div class="clip-head">
+            <i class="editor">&lt;/&gt;</i>
+            <div><b>Code</b>VS Code</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <code><em>const</em> trip = {<br>&nbsp; to: <s>'Tokyo'</s>,<br>&nbsp; days: <strong>7</strong>,<br>&nbsp; night: <strong>true</strong><br>}</code>
+          <div class="meta">8 min ago<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support.html#organize" aria-label="Tokyo trip · Favorites and tags" class="clip list" data-tags="favorites travel">
+          <div class="clip-head">
+            <i class="notes"></i>
+            <div><b>Tokyo trip</b>Notes</div>
+            <svg class="favorite"><use href="#star"/></svg>
+          </div>
+          <ul><li>Book tickets</li><li>Daikanyama</li><li>Night photos</li></ul>
+          <div class="meta">3 min ago<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support.html#images" aria-label="Tokyo at dusk · Text in images" class="clip photo" data-tags="travel design">
+          <div class="clip-head">
+            <i class="photos"></i>
+            <div><b>Tokyo at dusk</b>Photos</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <img src="support/tokyo.webp" width="660" height="440" alt="">
+          <div class="meta">Just now<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support.html#search" aria-label="Color · Search and filter" class="clip color" data-tags="design">
+          <div class="clip-head">
+            <i class="figma"><span></span></i>
+            <div><b>Color</b>Figma</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <div class="swatch"><b>#4285FF</b></div>
+          <div class="meta">1 min ago<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support.html#files" aria-label="File · Why can’t I copy a file again?" class="clip file" data-tags="travel">
+          <div class="clip-head">
+            <i class="finder"><span></span></i>
+            <div><b>File</b>Finder</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <div class="document"><span>PDF</span>Tokyo Guide.pdf</div>
+          <div class="meta">5 min ago<svg><use href="#copy"/></svg></div>
+        </a>
+          <div class="no-clips" hidden><p role="status">No matching sample clips</p><button>Show all</button></div>
+        </div>
+      </div>
+    </section>
+    <section class="wrap features" aria-label="Feature guides">
+      <div class="feature-text">
+        <h2>Find it with a single clue.</h2>
+        <div class="feature">
+          <button hidden aria-pressed="true" aria-controls="preview-search">Search and filter</button>
+          <p>Looking for a link you copied from Safari last week? Combine filters for the source app, content type and date.</p>
+          <a href="support.html#search">Search and filter <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="feature">
+          <button hidden aria-pressed="false" aria-controls="preview-images">Text in images</button>
+          <p>Remember a line from a screenshot? Type those words to find it. ClipFlow recognizes image text on your Mac.</p>
+          <a href="support.html#images">Text in images <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+        <div class="feature">
+          <button hidden aria-pressed="false" aria-controls="preview-organize">Favorites and tags</button>
+          <p>Star a reply you use often or create a tag for each project. Select several clips to organize them together.</p>
+          <a href="support.html#organize">Favorites and tags <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        </div>
+      </div>
+      <div class="previews">
+        <div id="preview-search"><img src="support/search-en-light.webp" data-themed alt="Filtering by links, Safari and the last seven days to find a coffee map" loading="lazy"></div>
+        <div id="preview-images"><img src="support/images-en-light.webp" data-themed alt="Searching for STUDIO 24 finds an image that contains those words" loading="lazy"></div>
+        <div id="preview-organize"><img src="support/organize-en-light.webp" data-themed alt="Favorite templates and checklists with a Work tag" loading="lazy"></div>
+      </div>
+    </section>
+    <section class="wrap benefits" aria-label="Storage and sync">
+      <div>
+        <svg aria-hidden="true"><use href="#stack"/></svg>
+        <h2>Local by default</h2>
+        <p>Get started without a ClipFlow account. Pause recording, exclude specific apps or export a local backup at any time.</p>
+        <a href="privacy.html">Privacy Policy<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+      </div>
+      <div>
+        <svg aria-hidden="true"><use href="#cloud"/></svg>
+        <h2>ClipFlow Plus</h2>
+        <p>Keep more history with unlimited favorites and tags. Turn on optional iCloud sync to pick up a clip on another Mac.</p>
+        <a href="support.html#plus">Compare Free and Plus<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+      </div>
+    </section>
+    <section class="wrap contact">
+      <img src="support/clipflow.png" alt="" width="84" height="84">
+      <h2>Ready for your next copy?</h2>
+      <p>Free with optional monthly, yearly or lifetime Plus access. Requires macOS 13 or later.</p>
+      <a class="button" href="https://apps.apple.com/app/id6826101787"><svg aria-hidden="true"><use href="#download"/></svg>Download on the Mac App Store</a>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div>
+      <span>© ClipFlow · WANG JIACHEN</span>
+      <a href="index.html">Overview</a>
+      <a href="support.html">Help &amp; Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://apps.apple.com/app/id6826101787">View on the Mac App Store<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+    <small>This website uses GitHub Pages hosting. Request metadata is handled under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</small>
+  </footer>
+</body>
+</html>

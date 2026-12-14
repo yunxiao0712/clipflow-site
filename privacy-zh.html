@@ -1,1 +1,152 @@
-<!doctype html><html lang="zh-Hans"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="ClipFlow — 隐私政策"><title>隐私政策 · ClipFlow</title><link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="favicon.png"></head><body><header><a href="index-zh.html"><strong>ClipFlow</strong></a><nav aria-label="导航"><a href="privacy-zh.html">隐私</a><a href="support-zh.html">支持</a><a href="privacy.html" lang="en">English</a></nav></header><main><h1>隐私政策</h1><p><small>2026-11-23 · WANG JIACHEN</small></p><section><h2>本机剪贴板历史</h2><p>开启记录时，ClipFlow 读取新复制的文字、图片和文件引用，在你的 Mac 上生成可搜索的历史。记录可能包含来源应用名称与图标、收录时间、标题、收藏、标签、预览、文件访问书签及已识别的图片文字。无需注册单独的 ClipFlow 账号。App 没有开发者运营的剪贴板服务器，也未集成广告、追踪、统计分析或自动崩溃上传 SDK。可选 iCloud 同步与 App Store 购买的数据处理见下文。</p></section><section><h2>可选的 iCloud 同步</h2><p>iCloud 同步需要有效的 ClipFlow Plus 权益，默认关闭，仅在你手动开启后工作。通过 Apple CloudKit，符合条件的文本、富文本、链接、代码、颜色、图片、已有图片文字识别结果、收藏、标签及来源应用图标，可在登录同一个 iCloud 账户的 Mac 之间同步。开启后会上传符合条件的已有记录，App 运行时继续同步后续变化。同步使用你自己的 iCloud 储存空间，空间不足、账户不可用或网络异常时可能暂停。数据保存在你账户的 CloudKit 私有数据库中，不保存在开发者运营的历史数据库中。CloudKit 通过 iCloud 账户控制访问，并为 ClipFlow 使用的记录字段及资产提供加密保护。符合条件的文件卡片会同步文件名、展示路径、可用的缩略图，以及来源 Mac 的名称和 ClipFlow 为其生成的标识符。缩略图可能显示原文件的部分内容。原文件、文件访问书签和设备设置保留在各自的 Mac。示例、不支持或过大的记录，以及匹配已支持凭据格式的内容不参与同步，但这些检查无法识别所有秘密。更换 iCloud 账户后，同步会暂停，需你核对后重新开启。</p></section><section><h2>购买与 Plus 权益</h2><p>月付、年付和一次付费的买断提供相同的 Plus 功能，均包含可选 iCloud 同步。付款、退款与自动续订由 Apple 处理。ClipFlow 使用 StoreKit 在设备上读取经过验证的商品与交易信息、续订与到期状态及撤销信息，用于管理权益。App 不会取得你的银行卡号码或 Apple 账户密码，也不会向开发者服务器上传交易明细。关闭自动续订后，权益保留到有效期结束。暂时无法验证 Plus 权益时，已开启的同步会暂停，确认权益有效后自动继续。确认没有有效 Plus 权益后，ClipFlow 会关闭同步。购买、续订或恢复权益后，需手动重新开启 iCloud 同步。“恢复购买”只恢复权益，不恢复剪贴板历史；历史通过另行开启的 iCloud 同步或本地备份恢复。App Store 购买与 iCloud 数据分别使用对应的系统账户。</p></section><section><h2>图片文字识别</h2><p>图片文字使用 Apple Vision 在本机识别，不会发送到识别服务器。识别文字与图片一起保存，用于搜索；旧图片可按需补充索引。可以在设置中关闭自动识别。“复制图片中的文字”会打开系统 Quick Look，由你使用实况文本选择和复制。另行开启 iCloud 同步后，符合条件的已保存图片及其识别文字可作为剪贴板记录同步。删除记录会移除本机库中的识别文字，已同步记录的删除会在同步可用时传播；导出文件和备份可能仍有副本。</p></section><section><h2>链接预览与临时文件</h2><p>主动预览网页链接时，macOS Quick Look 可能连接目标网站。该网站可能收到网址、IP 地址等常规请求信息，不会收到你的整份历史。文本在 ClipFlow 内预览和编辑。链接与图片的系统预览会生成本地临时文件。为支持使用其他 App 打开，副本可能在预览关闭后保留；ClipFlow 启动时会清理超过七天未修改的预览临时文件。</p></section><section><h2>文件与权限</h2><p>文件卡片保存原文件引用和预览，不为原文件制作永久备份。复制文件时，macOS 可能授予访问权限。“文件与备份”还可授权所选目录的只读访问，并移除这些额外授权。移除授权不会删除历史，也不一定撤销 macOS 通过其他途径授予的访问。已删除、不可访问或部分移动后的原文件可能无法再次使用。同步后的文件卡片可在其他 Mac 上显示预览。复制原文件需要在来源 Mac 上访问该文件。</p></section><section><h2>存储、容量与备份</h2><p>本机历史保存在 App 沙盒中。ClipFlow 不对本地历史或导出的 JSON 备份另行加密，设备保护与系统备份取决于你的 macOS 设置。导入、导出和恢复备份可能保留文字与图片副本。每台 Mac 使用各自的容量与设置，已同步记录因容量从某台 Mac 移出，不会仅因此删除云端副本。Plus 到期后，超出免费容量的普通记录保留在“本地归档”，已有收藏、标签及归类保留；恢复 Plus 前，新增操作按免费额度处理。请妥善保管备份，不要公开分享。</p></section><section><h2>控制与删除</h2><p>“暂停记录”停止新增捕获；若要停止已有记录的同步，需另外关闭 iCloud 同步。关闭同步或失去 Plus 权益会保留已有本机与 iCloud 副本。你可以删除卡片或清空本机库，清空包括收藏和带标签的卡片。已同步记录的删除会在同步可用时传播到其他已开启同步的 Mac，包括关闭同步期间排队的删除。“清空历史”不一定移除当前本机库之外的云端记录。你也可以通过 macOS 的 iCloud 储存管理处理 App 的云端数据。另行导出的文件、恢复备份、系统备份和原始文件需分别管理。</p></section><section><h2>敏感信息</h2><p>“忽略敏感内容”默认关闭，可手动开启。开启后跳过来源标记为机密、临时或自动生成的内容、排除名单中的 App、可识别的认证凭据（如 Bearer、Authorization Basic、典型 JWT）及支持的密钥格式（如 GitHub 令牌、sk- 密钥、AWS 访问密钥 ID、PEM 私钥头）。普通关键词、变量名或凭据字段赋值本身不会触发过滤。开关及排除名单保存在本机，跳过提示仅显示原因。开启保护时，新识别文字在保存前经过相同检查；识别结果被排除不会删除已保存的图片。即使本机过滤关闭，同步仍执行独立的已支持凭据检查。原文件内容不作扫描，检查和 OCR 无法识别所有秘密；复制敏感信息前请暂停记录。</p></section><section><h2>客服与政策变更</h2><p>你主动联系客服时发送的邮箱、问题描述及已打码附件等信息，用于处理请求。请不要发送私人剪贴板历史、凭据、身份证件或支付信息。公开发布者署名为 WANG JIACHEN。本政策说明包含 Plus 和可选 iCloud 同步的版本，实际功能是否可用以发布版本为准。数据处理发生重要变化时，会更新政策，并在需要时于相关功能启用前在 App 内说明。</p></section><p><a href="mailto:yunxiao0712@outlook.com">yunxiao0712@outlook.com</a></p><p><small>本网站使用 GitHub Pages 托管；访问请求信息的处理参见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</small></p></main><footer>ClipFlow · WANG JIACHEN</footer></body></html>
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ClipFlow — 隐私政策">
+  <meta name="color-scheme" content="light dark">
+  <title>隐私政策 · ClipFlow</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <script src="site.js"></script>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body id="top" class="privacy">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.45 7.1.96-5.2 4.96 1.3 7.05-6.3-3.4-6.3 3.4L7 14.37 1.8 9.4l7.1-.96z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="15" rx="2.5"/><path d="M8 7V5a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-2"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 1 1 9 0"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14a9 9 0 0 1-10.9-11A9.2 9.2 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="magnifier" viewBox="0 0 24 24"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="stack" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8Z M2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+    <symbol id="plane" viewBox="0 0 24 24"><path d="m3 8 1-2 9 2 4-4q3-3 4-1t-1 4l-4 4 2 9-2 1-4-7-4 4v3l-1 1-2-3-3-2 1-1h3l4-4Z"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="M3 21 6 7l10 2 1 9Z M3 21l7-7M13 6l3-3 6 6-3 3"/></symbol>
+    <symbol id="braces" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 3l-4 18"/></symbol>
+    <symbol id="cloud" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1-.7-9.95A7 7 0 0 1 19 10a4.5 4.5 0 0 1-.5 9Z"/></symbol>
+  </svg>
+  <header>
+    <nav class="wrap" aria-label="导航">
+      <a href="index-zh.html" class="brand"><img src="support/clipflow.png" width="46" height="46" alt="">ClipFlow</a>
+      <div class="sections" id="sections">
+        <a href="index-zh.html">产品概览</a>
+        <a href="support-zh.html">帮助与支持</a>
+        <a href="privacy-zh.html" aria-current="page">隐私政策</a>
+      </div>
+      <div class="actions">
+        <a href="privacy.html" lang="en" class="locale"><svg aria-hidden="true"><use href="#globe"/></svg>English</a>
+        <button type="button" hidden class="theme" data-dark="切换至深色模式" data-light="切换至浅色模式">
+          <svg class="sun" aria-hidden="true"><use href="#sun"/></svg>
+          <svg class="moon" aria-hidden="true"><use href="#moon"/></svg>
+        </button>
+        <a class="button" href="support-zh.html#contact" aria-label="联系支持"><svg aria-hidden="true"><use href="#mail"/></svg>联系支持</a>
+        <button type="button" hidden class="menu" aria-controls="sections" aria-expanded="false" aria-label="导航">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+
+      <svg class="shield" aria-hidden="true" viewBox="0 0 104 112">
+        <defs>
+          <linearGradient id="glass" x2=".8" y2="1">
+            <stop stop-color="#71e1ff"/><stop offset=".46" stop-color="#0b8afa"/>
+            <stop offset=".82" stop-color="#004ee4"/><stop offset="1" stop-color="#4745ff"/>
+          </linearGradient>
+          <linearGradient id="rim" x2=".4" y2="1">
+            <stop stop-color="#a8eaff"/><stop offset=".5" stop-color="#4688ff"/><stop offset="1" stop-color="#1835ab"/>
+          </linearGradient>
+          <linearGradient id="reflection" x2=".12" y2="1">
+            <stop stop-color="#fff" stop-opacity=".7"/><stop offset="1" stop-color="#fff" stop-opacity=".03"/>
+          </linearGradient>
+        </defs>
+        <path fill="url(#rim)" d="M52 3 98 20v31q0 39-46 59Q6 90 6 51V20Z"/>
+        <path fill="url(#glass)" stroke="#c9f6ff" stroke-width="1.2" d="M52 7 94 23v28q0 36-42 53Q10 87 10 51V23Z"/>
+        <path fill="url(#reflection)" d="M52 10 91 25C77 46 42 55 14 57L13 25Z"/>
+        <path stroke="white" stroke-width="6" d="M40 50v-8a12 12 0 1 1 24 0v8"/>
+        <rect x="32" y="48" width="40" height="30" rx="7" fill="white"/>
+        <path stroke="#1968e8" stroke-width="5" d="M52 61v6"/>
+      </svg>
+      <h1 id="headline">隐私政策</h1>
+      <p class="byline">更新于 <time datetime="2026-11-23">2026-11-23</time> <span>·</span> WANG JIACHEN</p>
+    </section>
+    <div class="wrap document-body">
+      <nav class="contents" aria-label="本页目录">
+        <h2>本页目录</h2>
+        <ol>
+          <li><a href="#history">本机剪贴板历史</a></li>
+          <li><a href="#icloud">可选的 iCloud 同步</a></li>
+          <li><a href="#purchases">购买与 Plus 权益</a></li>
+          <li><a href="#recognition">图片文字识别</a></li>
+          <li><a href="#previews">链接预览与临时文件</a></li>
+          <li><a href="#files">文件与权限</a></li>
+          <li><a href="#storage">存储、容量与备份</a></li>
+          <li><a href="#deletion">控制与删除</a></li>
+          <li><a href="#sensitive">敏感信息</a></li>
+          <li><a href="#support">客服与政策变更</a></li>
+        </ol>
+      </nav>
+      <div class="policy">
+        <section id="history">
+          <h2><span aria-hidden="true">01</span>本机剪贴板历史</h2>
+          <p>开启记录时，ClipFlow 读取新复制的文字、图片和文件引用，在你的 Mac 上生成可搜索的历史。记录可能包含来源应用名称与图标、收录时间、标题、收藏、标签、预览、文件访问书签及已识别的图片文字。无需注册单独的 ClipFlow 账号。App 没有开发者运营的剪贴板服务器，也未集成广告、追踪、统计分析或自动崩溃上传 SDK。可选 iCloud 同步与 App Store 购买的数据处理见下文。</p>
+        </section>
+        <section id="icloud">
+          <h2><span aria-hidden="true">02</span>可选的 iCloud 同步</h2>
+          <p>iCloud 同步需要有效的 ClipFlow Plus 权益，默认关闭，仅在你手动开启后工作。通过 Apple CloudKit，符合条件的文本、富文本、链接、代码、颜色、图片、已有图片文字识别结果、收藏、标签及来源应用图标，可在登录同一个 iCloud 账户的 Mac 之间同步。开启后会上传符合条件的已有记录，App 运行时继续同步后续变化。同步使用你自己的 iCloud 储存空间，空间不足、账户不可用或网络异常时可能暂停。数据保存在你账户的 CloudKit 私有数据库中，不保存在开发者运营的历史数据库中。CloudKit 通过 iCloud 账户控制访问，并为 ClipFlow 使用的记录字段及资产提供加密保护。符合条件的文件卡片会同步文件名、展示路径、可用的缩略图，以及来源 Mac 的名称和 ClipFlow 为其生成的标识符。缩略图可能显示原文件的部分内容。原文件、文件访问书签和设备设置保留在各自的 Mac。示例、不支持或过大的记录，以及匹配已支持凭据格式的内容不参与同步，但这些检查无法识别所有秘密。更换 iCloud 账户后，同步会暂停，需你核对后重新开启。</p>
+        </section>
+        <section id="purchases">
+          <h2><span aria-hidden="true">03</span>购买与 Plus 权益</h2>
+          <p>月付、年付和一次付费的买断提供相同的 Plus 功能，均包含可选 iCloud 同步。付款、退款与自动续订由 Apple 处理。ClipFlow 使用 StoreKit 在设备上读取经过验证的商品与交易信息、续订与到期状态及撤销信息，用于管理权益。App 不会取得你的银行卡号码或 Apple 账户密码，也不会向开发者服务器上传交易明细。关闭自动续订后，权益保留到有效期结束。暂时无法验证 Plus 权益时，已开启的同步会暂停，确认权益有效后自动继续。确认没有有效 Plus 权益后，ClipFlow 会关闭同步。购买、续订或恢复权益后，需手动重新开启 iCloud 同步。“恢复购买”只恢复权益，不恢复剪贴板历史；历史通过另行开启的 iCloud 同步或本地备份恢复。App Store 购买与 iCloud 数据分别使用对应的系统账户。</p>
+        </section>
+        <section id="recognition">
+          <h2><span aria-hidden="true">04</span>图片文字识别</h2>
+          <p>图片文字使用 Apple Vision 在本机识别，不会发送到识别服务器。识别文字与图片一起保存，用于搜索；旧图片可按需补充索引。可以在设置中关闭自动识别。“复制图片中的文字”会打开系统 Quick Look，由你使用实况文本选择和复制。另行开启 iCloud 同步后，符合条件的已保存图片及其识别文字可作为剪贴板记录同步。删除记录会移除本机库中的识别文字，已同步记录的删除会在同步可用时传播；导出文件和备份可能仍有副本。</p>
+        </section>
+        <section id="previews">
+          <h2><span aria-hidden="true">05</span>链接预览与临时文件</h2>
+          <p>主动预览网页链接时，macOS Quick Look 可能连接目标网站。该网站可能收到网址、IP 地址等常规请求信息，不会收到你的整份历史。文本在 ClipFlow 内预览和编辑。链接与图片的系统预览会生成本地临时文件。为支持使用其他 App 打开，副本可能在预览关闭后保留；ClipFlow 启动时会清理超过七天未修改的预览临时文件。</p>
+        </section>
+        <section id="files">
+          <h2><span aria-hidden="true">06</span>文件与权限</h2>
+          <p>文件卡片保存原文件引用和预览，不为原文件制作永久备份。复制文件时，macOS 可能授予访问权限。“文件与备份”还可授权所选目录的只读访问，并移除这些额外授权。移除授权不会删除历史，也不一定撤销 macOS 通过其他途径授予的访问。已删除、不可访问或部分移动后的原文件可能无法再次使用。同步后的文件卡片可在其他 Mac 上显示预览。复制原文件需要在来源 Mac 上访问该文件。</p>
+        </section>
+        <section id="storage">
+          <h2><span aria-hidden="true">07</span>存储、容量与备份</h2>
+          <p>本机历史保存在 App 沙盒中。ClipFlow 不对本地历史或导出的 JSON 备份另行加密，设备保护与系统备份取决于你的 macOS 设置。导入、导出和恢复备份可能保留文字与图片副本。每台 Mac 使用各自的容量与设置，已同步记录因容量从某台 Mac 移出，不会仅因此删除云端副本。Plus 到期后，超出免费容量的普通记录保留在“本地归档”，已有收藏、标签及归类保留；恢复 Plus 前，新增操作按免费额度处理。请妥善保管备份，不要公开分享。</p>
+        </section>
+        <section id="deletion">
+          <h2><span aria-hidden="true">08</span>控制与删除</h2>
+          <p>“暂停记录”停止新增捕获；若要停止已有记录的同步，需另外关闭 iCloud 同步。关闭同步或失去 Plus 权益会保留已有本机与 iCloud 副本。你可以删除卡片或清空本机库，清空包括收藏和带标签的卡片。已同步记录的删除会在同步可用时传播到其他已开启同步的 Mac，包括关闭同步期间排队的删除。“清空历史”不一定移除当前本机库之外的云端记录。你也可以通过 macOS 的 iCloud 储存管理处理 App 的云端数据。另行导出的文件、恢复备份、系统备份和原始文件需分别管理。</p>
+        </section>
+        <section id="sensitive">
+          <h2><span aria-hidden="true">09</span>敏感信息</h2>
+          <p>“忽略敏感内容”默认关闭，可手动开启。开启后跳过来源标记为机密、临时或自动生成的内容、排除名单中的 App、可识别的认证凭据（如 Bearer、Authorization Basic、典型 JWT）及支持的密钥格式（如 GitHub 令牌、sk- 密钥、AWS 访问密钥 ID、PEM 私钥头）。普通关键词、变量名或凭据字段赋值本身不会触发过滤。开关及排除名单保存在本机，跳过提示仅显示原因。开启保护时，新识别文字在保存前经过相同检查；识别结果被排除不会删除已保存的图片。即使本机过滤关闭，同步仍执行独立的已支持凭据检查。原文件内容不作扫描，检查和 OCR 无法识别所有秘密；复制敏感信息前请暂停记录。</p>
+        </section>
+        <section id="support">
+          <h2><span aria-hidden="true">10</span>客服与政策变更</h2>
+          <p>你主动联系客服时发送的邮箱、问题描述及已打码附件等信息，用于处理请求。请不要发送私人剪贴板历史、凭据、身份证件或支付信息。公开发布者署名为 WANG JIACHEN。本政策说明包含 Plus 和可选 iCloud 同步的版本，实际功能是否可用以发布版本为准。数据处理发生重要变化时，会更新政策，并在需要时于相关功能启用前在 App 内说明。</p>
+        </section>
+        <p class="email">联系支持 · <a href="mailto:yunxiao0712@outlook.com">yunxiao0712@outlook.com</a></p>
+      </div>
+    </div>
+  </main>
+  <footer class="wrap">
+    <div>
+      <span>© ClipFlow · WANG JIACHEN</span>
+      <a href="index-zh.html">产品概览</a>
+      <a href="support-zh.html">帮助与支持</a>
+      <a href="privacy-zh.html">隐私政策</a>
+      <a href="https://apps.apple.com/app/id6826101787">在 Mac App Store 查看<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#top">回到顶部 ↑</a>
+    </div>
+    <small>本网站使用 GitHub Pages 托管。访问请求信息的处理参见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</small>
+  </footer>
+</body>
+</html>

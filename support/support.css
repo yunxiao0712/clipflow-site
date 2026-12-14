@@ -1,0 +1,152 @@
+.support { --guides: url(guides.webp) }
+[data-theme="dark"] .support { --guides: url(guides-dark.webp) }
+.lookup {
+  position: relative; z-index: 3; width: min(90%, 610px); margin: 32px auto 0;
+}
+form {
+  display: flex; align-items: center; gap: 13px; padding: 0 21px 0 24px; height: 66px;
+  background: var(--surface); border-radius: 36px; box-shadow: var(--shadow); color: var(--secondary);
+  transition: box-shadow .2s;
+}
+form:focus-within { box-shadow: 0 0 0 3px #227eff73, var(--shadow) }
+form svg { width: 24px; height: 24px; stroke-width: 2 }
+input:focus + kbd, input:not(:placeholder-shown) + kbd { display: none }
+.matches {
+  position: absolute; top: 100%; margin-top: 10px; width: 100%; padding: 8px;
+  background: var(--surface); box-shadow: var(--shadow); text-align: left; border-radius: 22px;
+  max-height: min(335px, 45dvh); overflow: auto; overscroll-behavior: contain;
+}
+.hits a, .matches p { display: block; padding: 12px 16px; border-radius: 14px; font-size: 16px }
+.hits a:focus-visible { outline-offset: -3px }
+.matches p, .hits a small { color: var(--secondary) }
+.hits a small { display: block; font-size: 13px }
+.matches p a { color: var(--blue); font-weight: 600 }
+.popular { display: flex; align-items: center; justify-content: center; gap: 21px; font-size: 14px; margin: 12px 0 0 }
+.popular span { color: var(--secondary) }
+.popular a { padding-block: 10px; font-weight: 550; color: var(--ink) }
+
+/* The five clips share a fixed composition, scaled with their containing shelf. */
+.shelf {
+  display: flex; justify-content: center; align-items: center; gap: 1.4%;
+  width: min(78%, 1020px); margin: clamp(42px, 4.2vw, 74px) auto 0; padding-bottom: 62px;
+  container-type: inline-size; user-select: none;
+}
+.code { --drop: 21%; --turn: -10deg; --delay: .16s }
+.list { --drop: 5%; --turn: -5deg; --delay: .08s }
+.photo {
+  flex-basis: 21%; border: 2px solid #1381ff; z-index: 1;
+  box-shadow: 0 0 0 2px var(--edge), 0 1.2cqw 3cqw #144ba733, inset 0 0 1cqw var(--shine);
+}
+.color { --drop: 5%; --turn: 5deg; --delay: .08s }
+.file { --drop: 21%; --turn: 10deg; --delay: .16s }
+.guides { margin-top: calc(var(--nav-height) + 24px) }
+.guide-heading { display: flex; align-items: center; justify-content: space-between; gap: 10px }
+.guide-heading a { padding-block: 10px; font-size: 15px; color: var(--blue); font-weight: 550 }
+.tiles { display: grid; grid-template-columns: repeat(4, 1fr); gap: clamp(18px, 1.7vw, 26px); margin-top: 32px }
+.tile { min-width: 0; border-radius: 22px; color: var(--secondary); font-size: 15px }
+.tile b {
+  display: flex; align-items: center; width: fit-content; gap: 6px; font-size: clamp(18px, 1.55vw, 22px);
+  line-height: 1.3; letter-spacing: -.02em; color: var(--ink); margin: 18px 0 6px;
+}
+.tile svg { width: .8em; height: .8em; color: var(--muted); stroke-width: 2.4; transition: transform .2s var(--ease) }
+.art { display: block; aspect-ratio: 1.5; border-radius: 22px; overflow: hidden }
+.art::before {
+  content: ""; display: block; height: 100%;
+  background: var(--guides) var(--position) / 201% 201% no-repeat;
+  transition: transform .45s var(--ease);
+}
+.recall { --position: left top }
+.search { --position: right top }
+.organize { --position: left bottom }
+.images { --position: right bottom }
+article {
+  display: none; position: relative; margin-top: 34px; padding: 50px 44px; border-radius: 26px;
+  background: var(--subtle); grid-template-columns: 4fr 5fr; align-items: center; gap: 5%;
+}
+article:target { display: grid; animation: appear .28s var(--ease) }
+article h3 { font-size: 30px; margin-bottom: 20px }
+article figure { margin: 0; text-align: center }
+article img { display: block; margin-inline: auto; width: 100%; aspect-ratio: 1.83; object-fit: contain }
+.demo {
+  display: inline-flex; align-items: center; gap: 8px; color: var(--blue); font: inherit;
+  font-size: 15px; font-weight: 600; min-height: 40px; padding: 0 16px; cursor: pointer;
+  background: var(--surface); border-radius: 20px; border: 1px solid var(--line);
+}
+.demo::before { content: ""; width: 11px; height: 12px; background: currentColor; clip-path: polygon(0 0,100% 50%,0 100%) }
+.demo.playing::before { clip-path: none; border-radius: 2px }
+.close {
+  position: absolute; top: 14px; right: 14px; border-radius: 50%; background: var(--line);
+  width: 34px; height: 34px; text-align: center; font-size: 24px; line-height: 32px;
+}
+.faq {
+  border-top: 1px solid var(--line); display: grid; grid-template-columns: 1fr 2fr;
+  margin-top: 90px; padding-top: 74px; align-items: start;
+}
+.faq h2 { position: sticky; top: calc(var(--nav-height) + 24px) }
+details { border-bottom: 1px solid var(--line) }
+details:first-child { margin-top: -12px }
+summary {
+  list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 20px;
+  cursor: pointer; font-size: 19px; font-weight: 550; line-height: 1.45; padding-block: 21px;
+  letter-spacing: -.015em; transition: color .18s;
+}
+summary::-webkit-details-marker { display: none }
+summary::after {
+  content: ""; flex: none; width: 19px; height: 19px;
+  background: linear-gradient(currentColor,currentColor) center / 100% 2px no-repeat,
+    linear-gradient(currentColor,currentColor) center / 2px 100% no-repeat;
+  transition: transform .2s var(--ease);
+}
+details[open] summary::after { transform: rotate(45deg) }
+details[open] summary { color: var(--blue) }
+details p { padding-right: 40px; animation: appear .22s var(--ease) }
+details p:last-child { padding-bottom: 24px }
+@media (hover: hover) and (pointer: fine) {
+  .popular a:hover, .tile:hover b, summary:hover, .close:hover { color: var(--blue) }
+  .tile:hover .art::before { transform: scale(1.06) }
+  .tile:hover svg { transform: translateX(3px); color: var(--blue) }
+  .hits a:hover { color: var(--blue); background: var(--subtle) }
+}
+@media (max-width: 1040px) {
+  .shelf { width: 89% }
+  .faq { grid-template-columns: 3fr 7fr }
+  .tile { font-size: 14px }
+}
+@media (max-width: 860px) {
+  .tiles { grid-template-columns: 1fr 1fr; gap: 32px 22px }
+  .tile b { font-size: 20px; margin-top: 14px }
+  .tile { font-size: 15px }
+  .shelf { width: 94%; padding-bottom: 46px }
+  .guides { margin-top: 26px }
+  .faq { display: block; padding-top: 54px; margin-top: 56px }
+  .faq h2 { position: static; margin-bottom: 22px }
+  article { padding: 38px 26px; grid-template-columns: 1fr; gap: 20px }
+  article img { max-width: 540px; margin: auto }
+}
+@media (max-width: 640px) {
+  .lookup { margin-top: 24px }
+  form { height: 54px; gap: 10px; padding: 0 16px }
+  form svg { width: 21px; height: 21px }
+  input { font-size: 16px }
+  kbd, .popular span { display: none }
+  .popular { margin-top: 6px; gap: 18px; font-size: 13px }
+  .shelf { width: min(152%, 900px); margin: 36px 0 0 50%; transform: translateX(-50%); padding-bottom: 40px }
+  .code, .file { display: none }
+  .list { --turn: -8deg; --drop: 9% }
+  .color { --turn: 8deg; --drop: 9% }
+  .photo { flex-basis: 23%; border-width: 1.5px }
+  .tiles { margin-top: 22px; gap: 24px 14px }
+  .tile { font-size: 14px; line-height: 1.45; text-wrap: balance }
+  .tile b { font-size: 17px; margin: 12px 0 4px; gap: 2px }
+  .art { border-radius: 16px }
+  article { padding: 32px 18px; margin-top: 22px }
+  article h3 { font-size: 23px; padding-right: 28px }
+  .faq { margin-top: 42px; padding-top: 40px }
+  summary { font-size: 17px; padding-block: 18px }
+  summary::after { width: 16px; height: 16px }
+  details p { padding-right: 10px }
+}
+@media (max-width: 420px) {
+  .tile b { font-size: 16px }
+  .tile svg { display: none }
+}

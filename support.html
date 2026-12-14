@@ -1,1 +1,240 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="ClipFlow — Help &amp; Support"><title>Help &amp; Support · ClipFlow</title><link rel="stylesheet" href="style.css"><link rel="icon" type="image/png" href="favicon.png"></head><body><header><a href="index.html"><strong>ClipFlow</strong></a><nav aria-label="Navigation"><a href="privacy.html">Privacy</a><a href="support.html">Support</a><a href="support-zh.html" lang="zh-Hans">简体中文</a></nav></header><main><h1>Help &amp; Support</h1><p><a href="mailto:yunxiao0712@outlook.com">yunxiao0712@outlook.com</a></p><section><h2>Open ClipFlow</h2><p>ClipFlow lives in the macOS menu bar. Click its icon or press the default shortcut ⌘⇧V. There is no Dock icon. The shortcut can be changed in Settings.</p></section><section><h2>A copied item is missing</h2><p>Check that recording is not paused, clear the search field, and check the Favorites and pinboard filters. Sensitive-content filtering and history capacity can also affect saved items.</p></section><section><h2>A file cannot be copied again</h2><p>The original file must still exist and be accessible. Use Files &amp; Backups to grant access to its folder if needed. Moving to another volume or deleting a file can break the reference; ClipFlow is not a file backup service.</p></section><section><h2>Recover history after a sandbox upgrade</h2><p>First export the current library from Files &amp; Backups. Then use Import History to choose your earlier library.json. Import merges records and keeps current preferences. Keep your original backup until you verify the result.</p></section><section><h2>Send a useful support request</h2><p>Include the app version, macOS version, steps to reproduce, and the expected result. Redact screenshots. Do not attach your full history, passwords, access bookmarks, identity documents or payment details.</p></section><section><h2>Free and Plus</h2><p>Free includes up to 200 ordinary history clips, 5 favorites, 3 custom tags and 5 clips in each tag. Search, advanced filters, multi-select and full image text recognition are available in both versions. Monthly, yearly and lifetime unlock the same Plus features: larger or unlimited history, unlimited collections and optional iCloud sync.</p></section><section><h2>Purchases, renewal and restoration</h2><p>In the version with Plus, open Settings → Upgrade Plus or Manage Plus. Purchases use your App Store account. Restore Purchases restores eligible Plus access on another Mac, not your clipboard history. Apple manages subscriptions and refunds. A lifetime purchase does not cancel an existing subscription; use Manage Subscription to turn off automatic renewal if needed. Official purchases open with the App Store release; prices and availability are shown in the app.</p></section><section><h2>iCloud sync between Macs</h2><p>Use the same iCloud account on your Macs, keep valid Plus access and enable iCloud Sync manually on each Mac. Sync runs automatically while ClipFlow is running and uses your iCloud storage. Eligible file cards show the name, display path, thumbnail and source Mac on other Macs. Copy the original file on the source Mac. Device settings stay on each Mac. If ClipFlow is temporarily unable to verify Plus, sync pauses and resumes after verification. When Plus expires, sync turns off and local records are kept. After renewal or restoration, enable sync again manually. If changes are delayed, check the sync status, network and available storage.</p></section><section><h2>ClipFlow Plus</h2><p>Plus offers monthly, yearly and lifetime options with the same features: larger history, unlimited favorites and tags, and optional iCloud sync. Purchases open with the App Store release; the in-app purchase page shows current prices, regions and availability.</p></section><p><small>This website uses GitHub Pages hosting. Request metadata is handled under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</small></p></main><footer>ClipFlow · WANG JIACHEN</footer></body></html>
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="ClipFlow — Help &amp; Support">
+  <meta name="color-scheme" content="light dark">
+  <title>Help &amp; Support · ClipFlow</title>
+  <link rel="icon" type="image/png" href="favicon.png">
+  <script src="site.js"></script>
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="support/support.css">
+  <script defer src="support/support.js"></script>
+</head>
+<body id="top" class="support">
+  <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
+    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
+    <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></symbol>
+    <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.45 7.1.96-5.2 4.96 1.3 7.05-6.3-3.4-6.3 3.4L7 14.37 1.8 9.4l7.1-.96z"/></symbol>
+    <symbol id="copy" viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="15" rx="2.5"/><path d="M8 7V5a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-2"/></symbol>
+    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 1 1 9 0"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14a9 9 0 0 1-10.9-11A9.2 9.2 0 1 0 20.8 14Z"/></symbol>
+    <symbol id="magnifier" viewBox="0 0 24 24"><path d="M18 10.5a7.5 7.5 0 1 1-15 0 7.5 7.5 0 1 1 15 0M16 16l5 5"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 2v13m-5-5 5 5 5-5M3 15v4a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-4"/></symbol>
+    <symbol id="stack" viewBox="0 0 24 24"><path d="m12 3 10 5-10 5L2 8Z M2 12l10 5 10-5M2 16l10 5 10-5"/></symbol>
+    <symbol id="plane" viewBox="0 0 24 24"><path d="m3 8 1-2 9 2 4-4q3-3 4-1t-1 4l-4 4 2 9-2 1-4-7-4 4v3l-1 1-2-3-3-2 1-1h3l4-4Z"/></symbol>
+    <symbol id="pen" viewBox="0 0 24 24"><path d="M3 21 6 7l10 2 1 9Z M3 21l7-7M13 6l3-3 6 6-3 3"/></symbol>
+    <symbol id="braces" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 3l-4 18"/></symbol>
+    <symbol id="cloud" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1-.7-9.95A7 7 0 0 1 19 10a4.5 4.5 0 0 1-.5 9Z"/></symbol>
+  </svg>
+  <header>
+    <nav class="wrap" aria-label="Navigation">
+      <a href="index.html" class="brand"><img src="support/clipflow.png" width="46" height="46" alt="">ClipFlow</a>
+      <div class="sections" id="sections">
+        <a href="index.html">Overview</a>
+        <a href="support.html" aria-current="page">Help &amp; Support</a>
+        <a href="privacy.html">Privacy Policy</a>
+      </div>
+      <div class="actions">
+        <a href="support-zh.html" lang="zh-Hans" class="locale"><svg aria-hidden="true"><use href="#globe"/></svg>简体中文</a>
+        <button type="button" hidden class="theme" data-dark="Switch to dark mode" data-light="Switch to light mode">
+          <svg class="sun" aria-hidden="true"><use href="#sun"/></svg>
+          <svg class="moon" aria-hidden="true"><use href="#moon"/></svg>
+        </button>
+        <a class="button" href="support.html#contact" aria-label="Contact support"><svg aria-hidden="true"><use href="#mail"/></svg>Contact support</a>
+        <button type="button" hidden class="menu" aria-controls="sections" aria-expanded="false" aria-label="Navigation">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
+        </button>
+      </div>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+
+      <h1 id="headline">How can we help?</h1>
+      <div class="lookup" hidden>
+        <form role="search">
+          <svg aria-hidden="true"><use href="#magnifier"/></svg>
+          <input type="search" aria-label="Search guides and FAQs" placeholder="Search guides and FAQs" autocomplete="off" spellcheck="false" aria-controls="matches" aria-keyshortcuts="/">
+          <kbd aria-hidden="true">/</kbd>
+        </form>
+        <div class="matches" id="matches" aria-label="Search results" hidden>
+          <div class="hits"></div>
+          <p hidden>No matches. Try another keyword. <a href="#contact">Contact support</a></p>
+        </div>
+        <span class="sr-only" role="status" data-label="Search results"></span>
+      </div>
+      <div class="popular">
+        <span>Popular</span>
+        <a href="#shortcuts">Shortcuts</a>
+        <a href="#sync">iCloud sync</a>
+        <a href="#restore">Restore purchases</a>
+      </div>
+      <div class="shelf">
+        <a href="support.html#recall" aria-label="Code · Copy and paste" class="clip code" data-tags="code">
+          <div class="clip-head">
+            <i class="editor">&lt;/&gt;</i>
+            <div><b>Code</b>VS Code</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <code><em>const</em> trip = {<br>&nbsp; to: <s>'Tokyo'</s>,<br>&nbsp; days: <strong>7</strong>,<br>&nbsp; night: <strong>true</strong><br>}</code>
+          <div class="meta">8 min ago<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support.html#organize" aria-label="Tokyo trip · Favorites and tags" class="clip list" data-tags="favorites travel">
+          <div class="clip-head">
+            <i class="notes"></i>
+            <div><b>Tokyo trip</b>Notes</div>
+            <svg class="favorite"><use href="#star"/></svg>
+          </div>
+          <ul><li>Book tickets</li><li>Daikanyama</li><li>Night photos</li></ul>
+          <div class="meta">3 min ago<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support.html#images" aria-label="Tokyo at dusk · Text in images" class="clip photo" data-tags="travel design">
+          <div class="clip-head">
+            <i class="photos"></i>
+            <div><b>Tokyo at dusk</b>Photos</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <img src="support/tokyo.webp" width="660" height="440" alt="">
+          <div class="meta">Just now<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support.html#search" aria-label="Color · Search and filter" class="clip color" data-tags="design">
+          <div class="clip-head">
+            <i class="figma"><span></span></i>
+            <div><b>Color</b>Figma</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <div class="swatch"><b>#4285FF</b></div>
+          <div class="meta">1 min ago<svg><use href="#copy"/></svg></div>
+        </a>
+        <a href="support.html#files" aria-label="File · Why can’t I copy a file again?" class="clip file" data-tags="travel">
+          <div class="clip-head">
+            <i class="finder"><span></span></i>
+            <div><b>File</b>Finder</div>
+            <svg><use href="#star"/></svg>
+          </div>
+          <div class="document"><span>PDF</span>Tokyo Guide.pdf</div>
+          <div class="meta">5 min ago<svg><use href="#copy"/></svg></div>
+        </a>
+      </div>
+    </section>
+    <section class="wrap guides" id="guides" aria-labelledby="guides-title">
+      <div class="guide-heading"><h2 id="guides-title">Feature guides</h2><a href="#faq">FAQ ↓</a></div>
+      <div class="tiles">
+        <a class="tile" href="#recall">
+          <span class="art recall"></span>
+          <b>Copy and paste<svg aria-hidden="true"><use href="#chevron"/></svg></b>
+          <span>Bring back an earlier clip</span>
+        </a>
+        <a class="tile" href="#search">
+          <span class="art search"></span>
+          <b>Search and filter<svg aria-hidden="true"><use href="#chevron"/></svg></b>
+          <span>Find clips by content, app or date</span>
+        </a>
+        <a class="tile" href="#organize">
+          <span class="art organize"></span>
+          <b>Favorites and tags<svg aria-hidden="true"><use href="#chevron"/></svg></b>
+          <span>Group your clips by project</span>
+        </a>
+        <a class="tile" href="#images">
+          <span class="art images"></span>
+          <b>Text in images<svg aria-hidden="true"><use href="#chevron"/></svg></b>
+          <span>Find screenshots by their text</span>
+        </a>
+      </div>
+      <article id="recall" data-keywords="clipboard history pasteboard" tabindex="-1">
+        <div><h3>Copy and paste</h3><p>Copy text, links, code, colors or images with ⌘C as usual. Press ⌘⇧V to open ClipFlow, select a card and press Space to preview it.</p><p>Press ⌘C or click the copy button at the bottom right of the card. Switch back to your app and press ⌘V to paste.</p></div>
+        <figure><img src="support/recall-en-light.webp" data-themed alt="A selected clip with shortcuts to copy and paste it" loading="lazy"></figure>
+        <a class="close" href="#guides" aria-label="Close guide">×</a>
+      </article>
+      <article id="search" data-keywords="filters find history" tabindex="-1">
+        <div><h3>Search and filter</h3><p>Remember a few words from a page? Search the title or the text of a card. You can also narrow results by type, source app and date.</p><p>To find a coffee map you viewed last week, filter by links, Safari and the date range when you copied it.</p></div>
+        <figure><img src="support/search-en-light.webp" data-themed alt="Filtering by links, Safari and the last seven days to find a coffee map" loading="lazy"><button type="button" class="demo" hidden data-stop="Stop demo">Play demo</button></figure>
+        <a class="close" href="#guides" aria-label="Close guide">×</a>
+      </article>
+      <article id="organize" data-keywords="pinboards batch multi-select" tabindex="-1">
+        <div><h3>Favorites and tags</h3><p>Click the star on a card to keep it in Favorites. Use the plus button in the tag bar to create a tag for a trip or a project.</p><p>Hold ⌘ and click individual cards, or Shift-click to select a range. Press Return to confirm, then use the toolbar to tag them together.</p></div>
+        <figure><img src="support/organize-en-light.webp" data-themed alt="Favorite templates and checklists with a Work tag" loading="lazy"></figure>
+        <a class="close" href="#guides" aria-label="Close guide">×</a>
+      </article>
+      <article id="images" data-keywords="OCR capture extract image text" tabindex="-1">
+        <div><h3>Text in images</h3><p>ClipFlow recognizes text in new image clips on your Mac by default. Type a few words from a screenshot to find the original.</p><p>To copy part of the text, right-click the image card and choose Copy Image Text. Click Live Text in Quick Look, select the words you need and press ⌘C.</p></div>
+        <figure><img src="support/images-en-light.webp" data-themed alt="Searching for STUDIO 24 finds an image that contains those words" loading="lazy"><button type="button" class="demo" hidden data-stop="Stop demo">Play demo</button></figure>
+        <a class="close" href="#guides" aria-label="Close guide">×</a>
+      </article>
+    </section>
+    <section class="wrap faq" id="faq" aria-labelledby="faq-title">
+      <h2 id="faq-title">FAQ</h2>
+      <div>
+        <details id="open" data-keywords="launch status bar">
+          <summary>Where do I open ClipFlow after installing it?</summary>
+          <p>ClipFlow runs in the menu bar at the top of your Mac screen. It has no Dock icon. Click the menu bar icon or press ⌘⇧V. You can change this shortcut in Settings.</p>
+        </details>
+        <details id="shortcuts" data-keywords="">
+          <summary>Which keyboard shortcuts can I use?</summary>
+          <p>Press ⌘⇧V to open your history. Hold ⌘ to see the numbers on the first nine cards in the current list. Press ⌘1 through ⌘9 to copy the corresponding clip.</p><p>Press Space to preview a card, Shift + Return to copy plain text, ⌘E to edit supported clips or ⌘, to open Settings.</p>
+        </details>
+        <details id="missing" data-keywords="lost not recording">
+          <summary>Why is a clip missing from my history?</summary>
+          <p>Check that recording is active. Clear the search field, select All and remove any type, app or date filters. If the clip is still missing, check your history limit, excluded apps and sensitive content settings.</p>
+        </details>
+        <details id="files" data-keywords="file permissions">
+          <summary>Why can’t I copy a file again?</summary>
+          <p>File cards keep a reference and a preview. Check that the original still exists on the source Mac. Use Files &amp; Backups to grant access to its folder if needed. Moving a file to another drive or deleting it can break the reference. Keep a separate backup of your files.</p>
+        </details>
+        <details id="backup" data-keywords="transfer move migration">
+          <summary>How do I back up history or restore it after a sandbox upgrade?</summary>
+          <p>First export the current library from Files &amp; Backups. Then use Import History to select your earlier library.json. Import merges records and keeps your current preferences. Keep the original backup until you’ve checked the result.</p>
+        </details>
+        <details id="privacy" data-keywords="privacy passwords">
+          <summary>How can I keep sensitive content out of my history?</summary>
+          <p>History stays on your Mac by default. Pause recording from the menu bar before copying passwords or other sensitive information. You can also enable Ignore sensitive clips and exclude specific apps. Filters can miss secrets. To pause iCloud sync of existing clips, turn it off separately.</p>
+        </details>
+        <details id="sync" data-keywords="multiple devices">
+          <summary>How do I set up iCloud sync between Macs?</summary>
+          <p>Make sure ClipFlow Plus is active on each Mac. Sign in to the same iCloud account and manually enable iCloud Sync on each Mac. Clips sync automatically while ClipFlow is running, using your iCloud storage.</p><p>Eligible file cards sync their names, display paths, thumbnails and source Mac. Original files, access permissions and device settings stay on their respective Macs.</p>
+        </details>
+        <details id="delayed" data-keywords="not syncing sync failed">
+          <summary>Why has iCloud sync paused?</summary>
+          <p>Check the sync status, network and available iCloud storage. If ClipFlow temporarily can’t verify Plus, sync resumes after verification. When Plus expires, sync turns off and your local records stay on your Mac. After renewing or restoring Plus, enable sync again on each Mac.</p>
+        </details>
+        <details id="plus" data-keywords="pricing plans limits free tier">
+          <summary>What’s included in Free and ClipFlow Plus?</summary>
+          <p>Free keeps up to 200 regular clips, 5 favorites and 3 custom tags with 5 clips each. Search, advanced filters, multiple selection and image text recognition are free.</p><p>Plus adds larger or unlimited history, unlimited favorites and tags, and optional iCloud sync. Monthly, yearly and lifetime purchases unlock the same features. Check the app for local pricing and availability.</p>
+        </details>
+        <details id="restore" data-keywords="restore subscription">
+          <summary>How do I restore purchases and history on a new Mac?</summary>
+          <p>Use the App Store account you bought Plus with. Open Settings, choose Upgrade Plus or Manage Plus, then click Restore Purchases to recover eligible Plus access. To bring back your history, separately enable iCloud Sync if you used it before, or import a local backup.</p>
+        </details>
+        <details id="renew" data-keywords="cancel automatic renewal">
+          <summary>Do I need to cancel my subscription after buying lifetime access?</summary>
+          <p>Yes. Your subscription continues to renew after a lifetime purchase. Go to Manage Plus and choose Manage Subscription to turn off automatic renewal. Apple handles subscriptions and refunds.</p>
+        </details>
+        <details id="feedback" data-keywords="contact email support request">
+          <summary>How do I report a problem or suggest a feature?</summary>
+          <p>Use Contact support on this page to email us. Tell us what you tried, what happened and what you expected. Include your ClipFlow and macOS versions and redact any private details in screenshots.</p>
+        </details>
+      </div>
+    </section>
+    <section class="wrap contact" id="contact" aria-labelledby="contact-title">
+      <h2 id="contact-title">Still need help?</h2>
+      <p>Include your ClipFlow and macOS versions, the steps to reproduce the issue and what you expected. Redact screenshots. Please leave out your clipboard history, passwords, access bookmarks, identity documents and payment details.</p>
+      <a href="mailto:yunxiao0712@outlook.com">yunxiao0712@outlook.com</a>
+    </section>
+  </main>
+  <footer class="wrap">
+    <div>
+      <span>© ClipFlow · WANG JIACHEN</span>
+      <a href="index.html">Overview</a>
+      <a href="support.html">Help &amp; Support</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="https://apps.apple.com/app/id6826101787">View on the Mac App Store<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <a href="#top">Back to top ↑</a>
+    </div>
+    <small>This website uses GitHub Pages hosting. Request metadata is handled under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</small>
+  </footer>
+</body>
+</html>
