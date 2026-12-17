@@ -1,5 +1,5 @@
 :root {
-  color-scheme: light;
+  color-scheme: only light;
   --paper: #fff;
   --stage: #f6f6f8;
   --ink: #1d1d1f;
@@ -10,7 +10,7 @@
   --gutter: clamp(20px, 5.3vw, 85px);
 }
 :root[data-theme="dark"] {
-  color-scheme: dark;
+  color-scheme: only dark;
   --paper: #070709;
   --stage: #131316;
   --ink: #f5f5f7;

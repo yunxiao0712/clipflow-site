@@ -2,13 +2,37 @@
 (() => {
   const root = document.documentElement;
   const key = "clipflow.appearance";
-  const system = matchMedia("(prefers-color-scheme: dark)");
-  let preference;
-  try { preference = localStorage.getItem(key); } catch { /* Private browsing */ }
+  const offline = location.protocol === "file:";
+  const directory = new URL(".", location.href).href;
+  const valid = value => value === "light" || value === "dark";
+  let preference, stored;
+
+  function readTheme() {
+    const carried = new URL(location.href).searchParams.get("theme");
+    try { stored = localStorage.getItem(key); } catch { stored = null; }
+    // Some browsers isolate local files or block storage entirely.
+    preference = valid(stored) && !(offline && valid(carried)) ? stored : carried;
+  }
+
+  function carryTheme() {
+    if (!valid(preference) || (!offline && stored === preference)) return;
+    const url = new URL(location.href);
+    url.searchParams.set("theme", preference);
+    if (url.href !== location.href) {
+      try { history.replaceState(history.state, "", url); } catch { /* Local file restrictions */ }
+    }
+    // Keep fragments, external URLs and the App Store download links intact.
+    for (const link of document.querySelectorAll('a[href]:not([href^="#"])')) {
+      if (!link.href.startsWith(directory)) continue;
+      if (!/^(index|support|privacy)(-zh)?\.html([?#]|$)/.test(link.href.slice(directory.length))) continue;
+      const params = new URLSearchParams(link.search);
+      params.set("theme", preference);
+      link.search = params;
+    }
+  }
 
   function applyTheme() {
-    const theme = preference === "light" || preference === "dark" ? preference
-      : system.matches ? "dark" : "light";
+    const theme = preference === "dark" ? "dark" : "light";
     root.dataset.theme = theme;
     const button = document.querySelector(".theme");
     if (!button) return;
@@ -16,27 +40,40 @@
     button.setAttribute("aria-label", label);
     button.title = label;
     button.hidden = false;
-    for (const image of document.querySelectorAll("[data-themed]")) {
+    carryTheme();
+    for (const image of document.querySelectorAll("img[data-themed][src]")) {
       const src = image.getAttribute("src");
       const next = src.replace(/-(light|dark)(?=\.|-demo)/, "-" + theme);
       if (next !== src) image.setAttribute("src", next);
     }
   }
+  readTheme();
   applyTheme();
-  system.addEventListener("change", applyTheme);
   window.addEventListener("storage", event => {
-    if (event.key === key || event.key === null) {
-      preference = event.newValue;
+    if (!offline && (event.key === key || event.key === null)) {
+      stored = preference = event.newValue;
       applyTheme();
     }
   });
   window.addEventListener("pageshow", event => {
     if (!event.persisted) return;
-    try { preference = localStorage.getItem(key); } catch { /* Keep the current choice. */ }
+    readTheme();
     applyTheme();
   });
 
   root.classList.add("scripted");
+  document.addEventListener("DOMContentLoaded", () => {
+    document.querySelector(".theme").addEventListener("click", () => {
+      preference = root.dataset.theme === "dark" ? "light" : "dark";
+      try {
+        localStorage.setItem(key, preference);
+        stored = localStorage.getItem(key);
+      } catch { stored = null; }
+      applyTheme();
+    });
+    applyTheme();
+  });
+
   document.addEventListener("DOMContentLoaded", () => {
     const videos = [...document.querySelectorAll("video")];
     const visible = "IntersectionObserver" in window && new IntersectionObserver(entries => {
@@ -48,6 +85,7 @@
         for (const other of videos) if (other !== video) other.pause();
       });
       const steps = video.nextElementSibling;
+      if (!steps?.matches("figcaption")) continue;
       steps.hidden = false;
       const buttons = steps.querySelectorAll("button");
       for (const step of buttons) {
@@ -64,12 +102,6 @@
         }
       });
     }
-    applyTheme();
-    document.querySelector(".theme").addEventListener("click", () => {
-      preference = root.dataset.theme === "dark" ? "light" : "dark";
-      applyTheme();
-      try { localStorage.setItem(key, preference); } catch { /* Storage is optional. */ }
-    });
     const menu = document.querySelector(".menu");
     const sections = document.querySelector(".sections");
     const setMenu = open => {
