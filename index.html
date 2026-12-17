@@ -68,7 +68,7 @@
     <section class="wrap chapter" id="showcase">
       <div class="heading"><h2>From copy to paste.</h2><a href="support.html#guides">Browse all guides ↗</a></div>
       <div class="gallery">
-        <div class="switcher" role="group" aria-label="Feature guides" hidden><button type="button" aria-controls="demo-recall">Copy and paste</button><button type="button" aria-controls="demo-drag">Drag from Favorites</button><button type="button" aria-controls="demo-images">Image search</button><button type="button" aria-controls="demo-search">Search and filter</button><button type="button" aria-controls="demo-organize">Use tags</button><button type="button" aria-controls="demo-cloud">Sync across Macs</button></div>
+        <div class="switcher" role="group" aria-label="Feature guides" hidden><button type="button" aria-controls="demo-recall">Copy and paste</button><button type="button" aria-controls="demo-preview">Preview a card</button><button type="button" aria-controls="demo-edit">Edit a card</button><button type="button" aria-controls="demo-drag">Drag from Favorites</button><button type="button" aria-controls="demo-images">Image search</button><button type="button" aria-controls="demo-search">Search and filter</button><button type="button" aria-controls="demo-organize">Use tags</button><button type="button" aria-controls="demo-cloud">Sync across Macs</button></div>
         <div class="scene" id="demo-recall">
           <figure class="player">
           <video width="1440" height="810" controls muted playsinline preload="none"
@@ -77,6 +77,26 @@
         </figure>
           <div class="scene-note"><span>Bring back the line you just lost.</span>
             <a href="support.html#recall">Read the steps ↗</a>
+          </div>
+        </div>
+        <div class="scene" id="demo-preview">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="Preview a card" poster="media/preview-en.webp" src="media/preview-en.mp4"></video>
+          <figcaption hidden><span>Jump to a step</span><button type="button" data-time="3.07">Select card</button><button type="button" data-time="5.07">Press Space</button><button type="button" data-time="7.05">Read last line</button><button type="button" data-time="9.03">Esc to return</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>Press Space to read the last line of a note.</span>
+            <a href="support.html#preview">Read the steps ↗</a>
+          </div>
+        </div>
+        <div class="scene" id="demo-edit">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="Edit a card" poster="media/edit-en.webp" src="media/edit-en.mp4"></video>
+          <figcaption hidden><span>Jump to a step</span><button type="button" data-time="3.07">Select card</button><button type="button" data-time="4.27">Edit with ⌘E</button><button type="button" data-time="5.23">Select time</button><button type="button" data-time="6.66">Change time</button><button type="button" data-time="7.54">Save</button><button type="button" data-time="9.03">Updated card</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>Change the meetup time from 09:00 to 10:00 before sharing.</span>
+            <a href="support.html#edit">Read the steps ↗</a>
           </div>
         </div>
         <div class="scene" id="demo-drag">
