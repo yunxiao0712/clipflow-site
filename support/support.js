@@ -5,12 +5,12 @@ const matches = document.getElementById("matches");
 const hits = matches.querySelector(".hits");
 const statusLabel = lookup.querySelector('[role="status"]');
 const normalize = text => text.normalize("NFKC").toLowerCase();
-const entries = [...document.querySelectorAll("article, details")].map(section => {
-  const guide = section.matches("article");
-  const title = section.querySelector("h3, summary").textContent;
+const entries = [...document.querySelectorAll("details")].map(section => {
+  const guide = section.matches(".lesson");
+  const title = section.querySelector(guide ? "summary b" : "summary").textContent;
   const category = document.querySelector(guide ? "#guides-title" : "#faq-title").textContent;
   const body = [...section.querySelectorAll("p")].map(p => p.textContent).join(" ");
-  const text = normalize([title, body, section.dataset.keywords || ""].join(" "));
+  const text = normalize([title, section.querySelector("small")?.textContent || "", body, section.dataset.keywords || ""].join(" "));
   return { id: section.id, title, category, text };
 });
 
@@ -80,31 +80,21 @@ document.addEventListener("click", event => {
   if (link && link.hash === location.hash) revealAnswer();
 });
 
-// The GIFs loop. Only load them on request and restore the still image on exit.
-for (const button of document.querySelectorAll(".demo")) {
-  const image = button.parentElement.querySelector("img");
-  const play = button.textContent;
-  function setPlaying(playing) {
-    button.classList.toggle("playing", playing);
-    const src = image.getAttribute("src");
-    image.src = playing ? src.replace(".webp", "-demo.gif") : src.replace("-demo.gif", ".webp");
-    button.textContent = playing ? button.dataset.stop : play;
-  }
-  button.addEventListener("click", () => setPlaying(!button.classList.contains("playing")));
-  window.addEventListener("hashchange", () => {
-    if (button.classList.contains("playing")) setPlaying(false);
+for (const lesson of document.querySelectorAll(".lesson")) {
+  lesson.addEventListener("toggle", () => {
+    if (!lesson.open) lesson.querySelector("video").pause();
+    else lesson.scrollIntoView({ block: "start" });
   });
-  button.hidden = false;
 }
 
 function revealAnswer() {
   const target = document.getElementById(location.hash.slice(1));
-  if (target?.matches("details")) {
-    target.open = true;
-    target.querySelector("summary").focus({ preventScroll: true });
-  }
+  if (!target?.matches("details")) return;
+  target.open = true;
+  target.querySelector("summary").focus({ preventScroll: true });
+  target.scrollIntoView({ block: "start" });
 }
 
+lookup.hidden = false;
 window.addEventListener("hashchange", revealAnswer);
 revealAnswer();
-lookup.hidden = false;

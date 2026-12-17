@@ -3,21 +3,23 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="description" content="用 ClipFlow 管理 Mac 剪贴板历史。 按 ⌘⇧V，找回文字、图片、代码和文件。">
+  <meta name="description" content="按 ⌘⇧V 打开剪贴板历史。 找回文字、链接和图片，接着用。">
   <meta name="color-scheme" content="light dark">
   <title>复制过的，随时找回。 · ClipFlow</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <script src="site.js"></script>
+  <meta property="og:title" content="复制过的，随时找回。 · ClipFlow">
+  <meta property="og:description" content="按 ⌘⇧V 打开剪贴板历史。 找回文字、链接和图片，接着用。">
+  <meta property="og:image" content="https://yunxiao0712.github.io/clipflow-site/media/cover-zh.jpg">
+  <link rel="canonical" href="https://yunxiao0712.github.io/clipflow-site/index-zh.html">
   <link rel="stylesheet" href="style.css">
   <script defer src="home.js"></script>
 </head>
 <body id="top" class="index">
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
-    <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 6 9 7 9-7"/></symbol>
     <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.4" ry="10"/><path d="M2 12h20"/></symbol>
     <symbol id="star" viewBox="0 0 24 24"><path d="m12 2 3.1 6.45 7.1.96-5.2 4.96 1.3 7.05-6.3-3.4-6.3 3.4L7 14.37 1.8 9.4l7.1-.96z"/></symbol>
     <symbol id="copy" viewBox="0 0 24 24"><rect x="3" y="7" width="13" height="15" rx="2.5"/><path d="M8 7V5a3 3 0 0 1 3-3h7a3 3 0 0 1 3 3v9a3 3 0 0 1-3 3h-2"/></symbol>
-    <symbol id="chevron" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
     <symbol id="arrow" viewBox="0 0 24 24"><path d="M5 19 19 5M6 5h13v13"/></symbol>
     <symbol id="sun" viewBox="0 0 24 24"><path d="M12 2v2m0 16v2M2 12h2m16 0h2M5 5l1.5 1.5m11 11L19 19M5 19l1.5-1.5m11-11L19 5M16.5 12a4.5 4.5 0 1 1-9 0 4.5 4.5 0 1 1 9 0"/></symbol>
     <symbol id="moon" viewBox="0 0 24 24"><path d="M20.8 14a9 9 0 0 1-10.9-11A9.2 9.2 0 1 0 20.8 14Z"/></symbol>
@@ -27,7 +29,6 @@
     <symbol id="plane" viewBox="0 0 24 24"><path d="m3 8 1-2 9 2 4-4q3-3 4-1t-1 4l-4 4 2 9-2 1-4-7-4 4v3l-1 1-2-3-3-2 1-1h3l4-4Z"/></symbol>
     <symbol id="pen" viewBox="0 0 24 24"><path d="M3 21 6 7l10 2 1 9Z M3 21l7-7M13 6l3-3 6 6-3 3"/></symbol>
     <symbol id="braces" viewBox="0 0 24 24"><path d="m7 7-5 5 5 5M17 7l5 5-5 5M14 3l-4 18"/></symbol>
-    <symbol id="cloud" viewBox="0 0 24 24"><path d="M6 19a5 5 0 0 1-.7-9.95A7 7 0 0 1 19 10a4.5 4.5 0 0 1-.5 9Z"/></symbol>
   </svg>
   <header>
     <nav class="wrap" aria-label="导航">
@@ -43,7 +44,7 @@
           <svg class="sun" aria-hidden="true"><use href="#sun"/></svg>
           <svg class="moon" aria-hidden="true"><use href="#moon"/></svg>
         </button>
-        <a class="button" href="support-zh.html#contact" aria-label="联系支持"><svg aria-hidden="true"><use href="#mail"/></svg>联系支持</a>
+        <a class="button" href="https://apps.apple.com/app/id6826101787">下载</a>
         <button type="button" hidden class="menu" aria-controls="sections" aria-expanded="false" aria-label="导航">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16M4 16h16"/></svg>
         </button>
@@ -51,15 +52,88 @@
     </nav>
   </header>
   <main>
-    <section class="hero" aria-labelledby="headline">
+    <section class="hero">
 
-      <h1 id="headline">复制过的，<span>随时找回。</span></h1>
-      <p class="intro">用 ClipFlow 管理 Mac 剪贴板历史。
-按 ⌘⇧V，找回文字、图片、代码和文件。</p>
-      <div class="hero-actions">
-        <a class="button" href="https://apps.apple.com/app/id6826101787"><svg aria-hidden="true"><use href="#download"/></svg>在 Mac App Store 下载</a>
-        <a href="support-zh.html#guides">功能指南<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+      <div class="wrap split">
+        <div class="message">
+          <p class="eyebrow">ClipFlow for Mac</p>
+          <h1>复制过的，<span>随时找回。</span></h1>
+          <p class="intro">按 ⌘⇧V 打开剪贴板历史。
+找回文字、链接和图片，接着用。</p>
+          <div class="cta"><a class="button" href="https://apps.apple.com/app/id6826101787"><svg aria-hidden="true"><use href="#download"/></svg>在 Mac App Store 下载</a><a href="#showcase" class="watch">看操作演示 <span aria-hidden="true">▶</span></a></div>
+          <p class="fine">免费下载 · 可选购 Plus · macOS 13 及以上</p>
+        </div>
+        <img class="device" data-themed src="media/pair-zh-light.webp" fetchpriority="high" width="1920" height="1080" alt="MacBook Pro 与 iMac 屏幕底部的 ClipFlow 剪贴板历史">
       </div>
+    </section>
+    <section class="wrap chapter" id="showcase">
+      <div class="heading"><h2>从复制到粘贴。</h2><a href="support-zh.html#guides">查看全部教程 ↗</a></div>
+      <div class="gallery">
+        <div class="switcher" role="group" aria-label="功能指南" hidden><button type="button" aria-controls="demo-recall">复制与粘贴</button><button type="button" aria-controls="demo-drag">从收藏拖图</button><button type="button" aria-controls="demo-images">搜图里的字</button><button type="button" aria-controls="demo-search">搜索与筛选</button><button type="button" aria-controls="demo-organize">给卡片加标签</button><button type="button" aria-controls="demo-cloud">跨 Mac 同步</button></div>
+        <div class="scene" id="demo-recall">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="复制与粘贴" poster="media/recall-zh.webp" src="media/recall-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="1.26">打开历史</button><button type="button" data-time="3.24">选择文字</button><button type="button" data-time="5.28">复制</button><button type="button" data-time="8.28">粘贴</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>上一条文字，照样能粘贴。</span>
+            <a href="support-zh.html#recall">了解使用方法 ↗</a>
+          </div>
+        </div>
+        <div class="scene" id="demo-drag">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="从收藏拖图" poster="media/drag-zh.webp" src="media/drag-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.55">打开收藏</button><button type="button" data-time="5.12">按住图片</button><button type="button" data-time="6.35">拖动</button><button type="button" data-time="8.35">松手</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>让常用图片随手可取。</span>
+            <a href="support-zh.html#drag">了解使用方法 ↗</a>
+          </div>
+        </div>
+        <div class="scene" id="demo-images">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="搜图里的字" poster="media/images-zh.webp" src="media/images-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="2.76">打开历史</button><button type="button" data-time="5.64">输入关键词</button><button type="button" data-time="8.18">找到图片</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>记得一句话，就能找回一张图。</span>
+            <a href="support-zh.html#images">了解使用方法 ↗</a>
+          </div>
+        </div>
+        <div class="scene" id="demo-search">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="搜索与筛选" poster="media/search-zh.webp" src="media/search-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.14">点开筛选</button><button type="button" data-time="4.63">链接</button><button type="button" data-time="6.16">来源应用</button><button type="button" data-time="7.68">Safari</button><button type="button" data-time="9.44">近七天</button><button type="button" data-time="12.1">查看结果</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>忘了网址，也能找回链接。</span>
+            <a href="support-zh.html#search">了解使用方法 ↗</a>
+          </div>
+        </div>
+        <div class="scene" id="demo-organize">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="给卡片加标签" poster="media/organize-zh.webp" src="media/organize-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.08">加号</button><button type="button" data-time="5.08">新建标签</button><button type="button" data-time="7.44">选择标签</button><button type="button" data-time="9.05">按标签查看</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>把一次旅行的资料放在一起。</span>
+            <a href="support-zh.html#organize">了解使用方法 ↗</a>
+          </div>
+        </div>
+        <div class="scene" id="demo-cloud">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="跨 Mac 同步" poster="media/cloud-zh.webp" src="media/cloud-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="4.6">同步开关</button><button type="button" data-time="6.6">确认</button><button type="button" data-time="9.99">复制</button><button type="button" data-time="12.38">打开 iMac</button><button type="button" data-time="14.66">新增卡片</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>在 MacBook 上复制，在 iMac 上接着用。</span>
+            <a href="support-zh.html#cloud">了解使用方法 ↗</a>
+          </div>
+        </div>
+      </div>
+      <details class="sandbox">
+        <summary>试试搜索示例卡片</summary>
+        <p>仅使用本页示例，不读取你的剪贴板。</p>
       <div class="library" role="region" aria-label="ClipFlow 示例卡片架">
         <div class="library-bar">
           <div class="brand"><img src="support/clipflow.png" width="40" height="40" alt="">ClipFlow</div>
@@ -86,7 +160,7 @@
           <code><em>const</em> trip = {<br>&nbsp; to: <s>'Tokyo'</s>,<br>&nbsp; days: <strong>7</strong>,<br>&nbsp; night: <strong>true</strong><br>}</code>
           <div class="meta">8 分钟前<svg><use href="#copy"/></svg></div>
         </a>
-        <a href="support-zh.html#organize" aria-label="东京行程 · 收藏与标签" class="clip list" data-tags="favorites travel">
+        <a href="support-zh.html#organize" aria-label="东京行程 · 给卡片加标签" class="clip list" data-tags="favorites travel">
           <div class="clip-head">
             <i class="notes"></i>
             <div><b>东京行程</b>备忘录</div>
@@ -95,7 +169,7 @@
           <ul><li>预订展览门票</li><li>逛代官山书店</li><li>拍摄东京夜景</li></ul>
           <div class="meta">3 分钟前<svg><use href="#copy"/></svg></div>
         </a>
-        <a href="support-zh.html#images" aria-label="东京夜景 · 图片文字识别" class="clip photo" data-tags="travel design">
+        <a href="support-zh.html#images" aria-label="东京夜景 · 搜图里的字" class="clip photo" data-tags="travel design">
           <div class="clip-head">
             <i class="photos"></i>
             <div><b>东京夜景</b>照片</div>
@@ -125,44 +199,79 @@
           <div class="no-clips" hidden><p role="status">没有符合条件的示例卡片</p><button>显示全部</button></div>
         </div>
       </div>
+      </details>
     </section>
-    <section class="wrap features" aria-label="功能指南">
-      <div class="feature-text">
-        <h2>记得一点，就能找到。</h2>
-        <div class="feature">
-          <button hidden aria-pressed="true" aria-controls="preview-search">搜索与筛选</button>
-          <p>想找上周从 Safari 复制的链接？按来源 App、内容类型和日期一起筛选。</p>
-          <a href="support-zh.html#search">搜索与筛选 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    <section class="band" id="batch">
+      <div class="wrap chapter">
+        <h2>多选几张，一起处理。</h2>
+        <p class="summary">先选第一张，按住 ⌘ 逐张点选，或按住 Shift 点最后一张连续选择。点「确认」或按回车，再从工具栏选择操作。按 Esc 退出多选。</p>
+      <div class="gallery">
+        <div class="switcher" role="group" aria-label="功能指南" hidden><button type="button" aria-controls="demo-batch-copy">批量复制</button><button type="button" aria-controls="demo-batch-favorites">批量收藏</button><button type="button" aria-controls="demo-batch-tags">批量添加标签</button><button type="button" aria-controls="demo-batch-delete">批量删除</button></div>
+        <div class="scene" id="demo-batch-copy">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="批量复制" poster="media/batch-copy-zh.webp" src="media/batch-copy-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.04">多选</button><button type="button" data-time="5.04">确认</button><button type="button" data-time="7.05">复制文本</button><button type="button" data-time="9.05">粘贴</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>把三条记录一次粘进文档。</span>
+            <a href="support-zh.html#batch-copy">了解使用方法 ↗</a>
+          </div>
         </div>
-        <div class="feature">
-          <button hidden aria-pressed="false" aria-controls="preview-images">图片文字识别</button>
-          <p>只记得截图中的一行字？直接搜这几个字。ClipFlow 在 Mac 上识别图片文字。</p>
-          <a href="support-zh.html#images">图片文字识别 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="scene" id="demo-batch-favorites">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="批量收藏" poster="media/batch-favorites-zh.webp" src="media/batch-favorites-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.04">多选</button><button type="button" data-time="5.04">确认</button><button type="button" data-time="7.05">收藏</button><button type="button" data-time="9.05">已收藏</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>把常用的几条内容一起留下。</span>
+            <a href="support-zh.html#batch-favorites">了解使用方法 ↗</a>
+          </div>
         </div>
-        <div class="feature">
-          <button hidden aria-pressed="false" aria-controls="preview-organize">收藏与标签</button>
-          <p>给常用回复加星标，为每个项目建一个标签。一次选中多张卡片，就能一起整理。</p>
-          <a href="support-zh.html#organize">收藏与标签 <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+        <div class="scene" id="demo-batch-tags">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="批量添加标签" poster="media/batch-tags-zh.webp" src="media/batch-tags-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.04">多选</button><button type="button" data-time="5.04">确认</button><button type="button" data-time="7.42">选标签</button><button type="button" data-time="9.04">查看结果</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>让三张卡片归到同一个项目。</span>
+            <a href="support-zh.html#batch-tags">了解使用方法 ↗</a>
+          </div>
+        </div>
+        <div class="scene" id="demo-batch-delete">
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="批量删除" poster="media/batch-delete-zh.webp" src="media/batch-delete-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.04">多选</button><button type="button" data-time="5.04">确认</button><button type="button" data-time="6.8">删除按钮</button><button type="button" data-time="9.04">核对张数</button></figcaption>
+        </figure>
+          <div class="scene-note"><span>先核对数量，再清理记录。</span>
+            <a href="support-zh.html#batch-delete">了解使用方法 ↗</a>
+          </div>
         </div>
       </div>
-      <div class="previews">
-        <div id="preview-search"><img src="support/search-zh-light.webp" data-themed alt="同时按链接、Safari 和近七天筛选出咖啡地图" loading="lazy"></div>
-        <div id="preview-images"><img src="support/images-zh-light.webp" data-themed alt="在搜索栏输入 STUDIO 24，找到包含这段文字的图片" loading="lazy"></div>
-        <div id="preview-organize"><img src="support/organize-zh-light.webp" data-themed alt="ClipFlow 收藏中带有工作标签的模板和检查清单" loading="lazy"></div>
       </div>
     </section>
-    <section class="wrap benefits" aria-label="存储与同步">
+    <section class="wrap chapter plans" id="plus">
       <div>
-        <svg aria-hidden="true"><use href="#stack"/></svg>
-        <h2>默认保存在 Mac 上</h2>
-        <p>无需注册 ClipFlow 账户。你可以随时暂停记录、排除指定 App，或导出本机备份。</p>
-        <a href="privacy-zh.html">隐私政策<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+        <p class="eyebrow">ClipFlow Plus</p>
+        <h2>给常用内容留更多位置。</h2>
+        <p>搜索、组合筛选、图片文字识别和批量操作均可免费使用。</p><p>Plus 提供月付、年付和买断，三种方式包含相同功能。</p>
+        <div class="links"><a href="support-zh.html#compare">看 Plus 功能对比 ↗</a><a href="support-zh.html#capacity">调整历史容量 ↗</a></div>
       </div>
-      <div>
-        <svg aria-hidden="true"><use href="#cloud"/></svg>
-        <h2>ClipFlow Plus</h2>
-        <p>扩充历史容量，不限收藏与标签。还可以手动开启 iCloud 同步，在多台 Mac 之间接着用。</p>
-        <a href="support-zh.html#plus">了解免费版与 Plus<svg aria-hidden="true"><use href="#chevron"/></svg></a>
+      <table>
+        <thead><tr><th scope="col">ClipFlow</th><th scope="col">免费版</th><th scope="col">Plus</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">普通历史</th><td>最多 200 条</td><td>不限</td></tr>
+          <tr><th scope="row">收藏卡片</th><td>5</td><td>不限</td></tr>
+          <tr><th scope="row">自定义标签</th><td>3</td><td>不限</td></tr>
+          <tr><th scope="row">每个标签的卡片</th><td>5</td><td>不限</td></tr>
+          <tr><th scope="row">iCloud 同步</th><td>—</td><td>可选开启</td></tr>
+        </tbody>
+      </table>
+    </section>
+    <section class="band">
+      <div class="wrap split trust">
+        <img data-themed src="media/desktop-zh-light.webp" width="1920" height="1080" alt="" loading="lazy">
+        <div><h2>记录什么，由你决定。</h2><p>复制记录默认保存在你的 Mac 上。你可以暂停记录、排除指定应用，也可以决定是否通过 iCloud 同步。</p><a href="privacy-zh.html">隐私政策 ↗</a></div>
       </div>
     </section>
     <section class="wrap contact">
@@ -174,10 +283,11 @@
   </main>
   <footer class="wrap">
     <div>
-      <span>© ClipFlow · WANG JIACHEN</span>
+      <span>© ClipFlow</span>
       <a href="index-zh.html">产品概览</a>
       <a href="support-zh.html">帮助与支持</a>
       <a href="privacy-zh.html">隐私政策</a>
+      <a href="support-zh.html#contact">联系支持</a>
       <a href="https://apps.apple.com/app/id6826101787">在 Mac App Store 查看<svg aria-hidden="true"><use href="#arrow"/></svg></a>
       <a href="#top">回到顶部 ↑</a>
     </div>

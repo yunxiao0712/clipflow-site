@@ -36,7 +36,34 @@
     applyTheme();
   });
 
+  root.classList.add("scripted");
   document.addEventListener("DOMContentLoaded", () => {
+    const videos = [...document.querySelectorAll("video")];
+    const visible = "IntersectionObserver" in window && new IntersectionObserver(entries => {
+      for (const entry of entries) if (!entry.isIntersecting) entry.target.pause();
+    });
+    for (const video of videos) {
+      if (visible) visible.observe(video);
+      video.addEventListener("play", () => {
+        for (const other of videos) if (other !== video) other.pause();
+      });
+      const steps = video.nextElementSibling;
+      steps.hidden = false;
+      const buttons = steps.querySelectorAll("button");
+      for (const step of buttons) {
+        step.addEventListener("click", () => {
+          video.pause();
+          video.preload = "auto";
+          video.currentTime = Number(step.dataset.time);
+        });
+      }
+      video.addEventListener("timeupdate", () => {
+        for (const step of buttons) {
+          const active = Math.abs(video.currentTime - Number(step.dataset.time)) < 0.26;
+          step.setAttribute("aria-pressed", String(active));
+        }
+      });
+    }
     applyTheme();
     document.querySelector(".theme").addEventListener("click", () => {
       preference = root.dataset.theme === "dark" ? "light" : "dark";
