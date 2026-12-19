@@ -124,11 +124,8 @@
       const placement = a.closest("header") ? "nav" : a.closest("footer") ? "footer" :
         a.closest(".hero") ? "hero" : "bottom";
       send("store-click",{placement});
-    } else if (a.matches(".switcher button,.watch")) {
-      const id = a.getAttribute("aria-controls") || "demo-recall";
-      const video = document.getElementById(id)?.querySelector("video");
-      if (video) chosen.add(video);
-      send("feature-select",{feature:id.replace(/^demo-/,"")});
+    } else if (a.matches(".watch")) {
+      send("feature-select",{feature:"showcase"});
     } else if (a.matches(".filters button")) {
       send("filter-select",{filter:a.dataset.filter || "all"});
     } else if (a.matches(".lesson summary")) {

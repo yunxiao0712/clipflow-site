@@ -8,13 +8,13 @@
   <title>复制过的，随时找回。 · ClipFlow</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <script src="site.js?v=9e3480b49257"></script>
-  <script defer src="promotion.js?v=675e391fdf18"></script>
+  <script defer src="promotion.js?v=685e7a4ed0c6"></script>
   <meta property="og:title" content="复制过的，随时找回。 · ClipFlow">
   <meta property="og:description" content="按 ⌘⇧V 打开剪贴板历史。 找回文字、链接和图片，接着用。">
   <meta property="og:image" content="https://yunxiao0712.github.io/clipflow-site/media/cover-zh.jpg">
   <link rel="canonical" href="https://yunxiao0712.github.io/clipflow-site/index-zh.html">
-  <link rel="stylesheet" href="style.css?v=ac8afa8209e4">
-  <script defer src="home.js?v=6b18e9d48693"></script>
+  <link rel="stylesheet" href="style.css?v=71ea1c06fd59">
+  <script defer src="home.js?v=21ba30cea945"></script>
 </head>
 <body id="top" class="index">
   <svg xmlns="http://www.w3.org/2000/svg" class="symbols" aria-hidden="true">
@@ -61,95 +61,42 @@
           <h1>复制过的，<span>随时找回。</span></h1>
           <p class="intro">按 ⌘⇧V 打开剪贴板历史。
 找回文字、链接和图片，接着用。</p>
-          <div class="cta"><a class="button" href="https://apps.apple.com/app/id6826101787"><svg aria-hidden="true"><use href="#download"/></svg>在 Mac App Store 下载</a><a href="#showcase" class="watch">看操作演示 <span aria-hidden="true">▶</span></a></div>
+          <div class="cta"><a class="button" href="https://apps.apple.com/app/id6826101787"><svg aria-hidden="true"><use href="#download"/></svg>在 Mac App Store 下载</a><a href="#showcase" class="watch">浏览功能 <span aria-hidden="true">↓</span></a></div>
           <p class="fine">免费下载 · 可选购 Plus · macOS 13 及以上</p>
         </div>
         <img class="device" data-themed src="media/pair-zh-light.webp" fetchpriority="high" width="1920" height="1080" alt="MacBook Pro 与 iMac 屏幕底部的 ClipFlow 剪贴板历史">
       </div>
     </section>
+    <svg class="symbols" aria-hidden="true">
+      <symbol id="eye" viewBox="0 0 24 24"><path d="M1.5 12Q6 4.5 12 4.5T22.5 12Q18 19.5 12 19.5T1.5 12Z"/><circle cx="12" cy="12" r="3.4"/></symbol>
+      <symbol id="tag" viewBox="0 0 24 24"><path d="M3 4.5A1.5 1.5 0 0 1 4.5 3h7L21 12.5a1.5 1.5 0 0 1 0 2.1L14.6 21a1.5 1.5 0 0 1-2.1 0L3 11.5Z"/><circle cx="8" cy="8" r="1.5"/></symbol>
+    </svg>
     <section class="wrap chapter" id="showcase">
       <div class="heading"><h2>从复制到粘贴。</h2><a href="support-zh.html#guides">查看全部教程 ↗</a></div>
-      <div class="gallery">
-        <div class="switcher" role="group" aria-label="功能指南" hidden><button type="button" aria-controls="demo-recall">复制与粘贴</button><button type="button" aria-controls="demo-preview">预览卡片</button><button type="button" aria-controls="demo-edit">编辑卡片</button><button type="button" aria-controls="demo-drag">从收藏拖图</button><button type="button" aria-controls="demo-images">搜图里的字</button><button type="button" aria-controls="demo-search">搜索与筛选</button><button type="button" aria-controls="demo-organize">给卡片加标签</button><button type="button" aria-controls="demo-cloud">跨 Mac 同步</button></div>
-        <div class="scene" id="demo-recall">
-          <figure class="player">
-          <video width="1440" height="810" controls muted playsinline preload="none"
-            aria-label="复制与粘贴" poster="media/recall-zh.webp" src="media/recall-zh.mp4"></video>
-          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="1.26">打开历史</button><button type="button" data-time="3.24">选择文字</button><button type="button" data-time="5.28">复制</button><button type="button" data-time="8.28">粘贴</button></figcaption>
-        </figure>
-          <div class="scene-note"><span>上一条文字，照样能粘贴。</span>
-            <a href="support-zh.html#recall">了解使用方法 ↗</a>
-          </div>
+      <div class="basics">
+        <div id="demo-recall">
+          <h3><svg aria-hidden="true"><use href="#copy"/></svg>复制与粘贴</h3>
+          <p>按 ⌘⇧V 找回之前复制的内容。选中卡片按 ⌘C，再到文档里按 ⌘V 粘贴。</p>
         </div>
-        <div class="scene" id="demo-preview">
-          <figure class="player">
-          <video width="1440" height="810" controls muted playsinline preload="none"
-            aria-label="预览卡片" poster="media/preview-zh.webp" src="media/preview-zh.mp4"></video>
-          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.07">选择卡片</button><button type="button" data-time="5.07">空格预览</button><button type="button" data-time="7.05">查看最后一行</button><button type="button" data-time="9.03">Esc 返回</button></figcaption>
-        </figure>
-          <div class="scene-note"><span>按一下空格，看清通知最后一行。</span>
-            <a href="support-zh.html#preview">了解使用方法 ↗</a>
-          </div>
+        <div id="demo-preview">
+          <h3><svg aria-hidden="true"><use href="#eye"/></svg>预览卡片</h3>
+          <p>选中卡片按空格键，读完长文、查看大图，或预览支持的文件。</p>
         </div>
-        <div class="scene" id="demo-edit">
-          <figure class="player">
-          <video width="1440" height="810" controls muted playsinline preload="none"
-            aria-label="编辑卡片" poster="media/edit-zh.webp" src="media/edit-zh.mp4"></video>
-          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.07">选择卡片</button><button type="button" data-time="4.27">⌘E 编辑</button><button type="button" data-time="5.23">选中时间</button><button type="button" data-time="6.66">修改时间</button><button type="button" data-time="7.54">保存</button><button type="button" data-time="9.03">查看结果</button></figcaption>
-        </figure>
-          <div class="scene-note"><span>把集合时间从 09:00 改成 10:00，再复制给朋友。</span>
-            <a href="support-zh.html#edit">了解使用方法 ↗</a>
-          </div>
+        <div id="demo-edit">
+          <h3><svg aria-hidden="true"><use href="#pen"/></svg>编辑卡片</h3>
+          <p>按 ⌘E 改好文字，按 ⌘S 保存。只更新这张卡片，原文档保持不变。</p>
         </div>
-        <div class="scene" id="demo-drag">
-          <figure class="player">
-          <video width="1440" height="810" controls muted playsinline preload="none"
-            aria-label="从收藏拖图" poster="media/drag-zh.webp" src="media/drag-zh.mp4"></video>
-          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.55">打开收藏</button><button type="button" data-time="5.12">按住图片</button><button type="button" data-time="6.35">拖动</button><button type="button" data-time="8.35">松手</button></figcaption>
-        </figure>
-          <div class="scene-note"><span>让常用图片随手可取。</span>
-            <a href="support-zh.html#drag">了解使用方法 ↗</a>
-          </div>
+        <div id="demo-search">
+          <h3><svg aria-hidden="true"><use href="#magnifier"/></svg>搜索与筛选</h3>
+          <p>按内容类型、来源应用和时间组合筛选，比如只看近七天从 Safari 复制的链接。</p>
         </div>
-        <div class="scene" id="demo-images">
-          <figure class="player">
-          <video width="1440" height="810" controls muted playsinline preload="none"
-            aria-label="搜图里的字" poster="media/images-zh.webp" src="media/images-zh.mp4"></video>
-          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="2.76">打开历史</button><button type="button" data-time="5.64">输入关键词</button><button type="button" data-time="8.18">找到图片</button></figcaption>
-        </figure>
-          <div class="scene-note"><span>记得一句话，就能找回一张图。</span>
-            <a href="support-zh.html#images">了解使用方法 ↗</a>
-          </div>
+        <div id="demo-drag">
+          <h3><svg aria-hidden="true"><use href="#star"/></svg>从收藏拖图</h3>
+          <p>给常用图片加星标。做演示时，从「收藏」把图片直接拖进幻灯片。</p>
         </div>
-        <div class="scene" id="demo-search">
-          <figure class="player">
-          <video width="1440" height="810" controls muted playsinline preload="none"
-            aria-label="搜索与筛选" poster="media/search-zh.webp" src="media/search-zh.mp4"></video>
-          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.14">点开筛选</button><button type="button" data-time="4.63">链接</button><button type="button" data-time="6.16">来源应用</button><button type="button" data-time="7.68">Safari</button><button type="button" data-time="9.44">近七天</button><button type="button" data-time="12.1">查看结果</button></figcaption>
-        </figure>
-          <div class="scene-note"><span>忘了网址，也能找回链接。</span>
-            <a href="support-zh.html#search">了解使用方法 ↗</a>
-          </div>
-        </div>
-        <div class="scene" id="demo-organize">
-          <figure class="player">
-          <video width="1440" height="810" controls muted playsinline preload="none"
-            aria-label="给卡片加标签" poster="media/organize-zh.webp" src="media/organize-zh.mp4"></video>
-          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.08">加号</button><button type="button" data-time="5.08">新建标签</button><button type="button" data-time="7.44">选择标签</button><button type="button" data-time="9.05">按标签查看</button></figcaption>
-        </figure>
-          <div class="scene-note"><span>把一次旅行的资料放在一起。</span>
-            <a href="support-zh.html#organize">了解使用方法 ↗</a>
-          </div>
-        </div>
-        <div class="scene" id="demo-cloud">
-          <figure class="player">
-          <video width="1440" height="810" controls muted playsinline preload="none"
-            aria-label="跨 Mac 同步" poster="media/cloud-zh.webp" src="media/cloud-zh.mp4"></video>
-          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="4.6">同步开关</button><button type="button" data-time="6.6">确认</button><button type="button" data-time="9.99">复制</button><button type="button" data-time="12.38">打开 iMac</button><button type="button" data-time="14.66">新增卡片</button></figcaption>
-        </figure>
-          <div class="scene-note"><span>在 MacBook 上复制，在 iMac 上接着用。</span>
-            <a href="support-zh.html#cloud">了解使用方法 ↗</a>
-          </div>
+        <div id="demo-organize">
+          <h3><svg aria-hidden="true"><use href="#tag"/></svg>给卡片加标签</h3>
+          <p>新建一个「周末」标签，用图钉把车票、地图和酒店地址放在一起。</p>
         </div>
       </div>
       <details class="sandbox">
@@ -222,60 +169,57 @@
       </div>
       </details>
     </section>
-    <section class="band" id="batch">
-      <div class="wrap chapter">
-        <h2>多选几张，一起处理。</h2>
-        <p class="summary">先选第一张，按住 ⌘ 逐张点选，或按住 Shift 点最后一张连续选择。点「确认」或按回车，再从工具栏选择操作。按 Esc 退出多选。</p>
-      <div class="gallery">
-        <div class="switcher" role="group" aria-label="功能指南" hidden><button type="button" aria-controls="demo-batch-copy">批量复制</button><button type="button" aria-controls="demo-batch-favorites">批量收藏</button><button type="button" aria-controls="demo-batch-tags">批量添加标签</button><button type="button" aria-controls="demo-batch-delete">批量删除</button></div>
-        <div class="scene" id="demo-batch-copy">
+    <div class="band">
+      <div class="wrap stories">
+        <section class="scene" id="demo-images">
+          <div class="scene-note">
+            <p class="kicker">图片文字识别</p>
+            <h2>搜几个字，
+找回一张截图。</h2>
+            <p>在搜索框里输入截图上的文字，找到原图后，可以复制整张图，也可以只摘一句话。文字识别在 Mac 上完成。</p>
+            <a href="support-zh.html#images">了解使用方法 ↗</a>
+          </div>
+          <figure class="player">
+          <video width="1440" height="810" controls muted playsinline preload="none"
+            aria-label="搜图里的字" poster="media/images-zh.webp" src="media/images-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="2.76">打开历史</button><button type="button" data-time="5.64">输入关键词</button><button type="button" data-time="8.18">找到图片</button></figcaption>
+        </figure>
+        </section>
+        <section class="scene" id="demo-batch-copy">
+          <div class="scene-note" id="batch">
+            <p class="kicker">多选与批量操作</p>
+            <h2>三条记录，
+一次粘贴。</h2>
+            <p>按住 ⌘ 逐张选，或用 Shift 选中一段。确认后点「复制文本」，再粘贴到文档，段落按列表顺序排列。也可以批量收藏、加标签或删除。</p>
+            <a href="support-zh.html#batch-copy">了解使用方法 ↗</a>
+          </div>
           <figure class="player">
           <video width="1440" height="810" controls muted playsinline preload="none"
             aria-label="批量复制" poster="media/batch-copy-zh.webp" src="media/batch-copy-zh.mp4"></video>
           <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.04">多选</button><button type="button" data-time="5.04">确认</button><button type="button" data-time="7.05">复制文本</button><button type="button" data-time="9.05">粘贴</button></figcaption>
         </figure>
-          <div class="scene-note"><span>把三条记录一次粘进文档。</span>
-            <a href="support-zh.html#batch-copy">了解使用方法 ↗</a>
+        </section>
+        <section class="scene" id="demo-cloud">
+          <div class="scene-note">
+            <p class="kicker">ClipFlow Plus · iCloud 同步</p>
+            <h2>换一台 Mac，
+接着用。</h2>
+            <p>在 MacBook 上复制一段话，同步后，打开 iMac 的剪贴板历史就能看到它。两端都需开通 Plus，使用同一 iCloud 账户并开启同步。演示已缩短等待时间。</p>
+            <a href="support-zh.html#cloud">了解使用方法 ↗</a>
           </div>
-        </div>
-        <div class="scene" id="demo-batch-favorites">
           <figure class="player">
           <video width="1440" height="810" controls muted playsinline preload="none"
-            aria-label="批量收藏" poster="media/batch-favorites-zh.webp" src="media/batch-favorites-zh.mp4"></video>
-          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.04">多选</button><button type="button" data-time="5.04">确认</button><button type="button" data-time="7.05">收藏</button><button type="button" data-time="9.05">已收藏</button></figcaption>
+            aria-label="跨 Mac 同步" poster="media/cloud-zh.webp" src="media/cloud-zh.mp4"></video>
+          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="4.6">同步开关</button><button type="button" data-time="6.6">确认</button><button type="button" data-time="9.99">复制</button><button type="button" data-time="12.38">打开 iMac</button><button type="button" data-time="14.66">新增卡片</button></figcaption>
         </figure>
-          <div class="scene-note"><span>把常用的几条内容一起留下。</span>
-            <a href="support-zh.html#batch-favorites">了解使用方法 ↗</a>
-          </div>
-        </div>
-        <div class="scene" id="demo-batch-tags">
-          <figure class="player">
-          <video width="1440" height="810" controls muted playsinline preload="none"
-            aria-label="批量添加标签" poster="media/batch-tags-zh.webp" src="media/batch-tags-zh.mp4"></video>
-          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.04">多选</button><button type="button" data-time="5.04">确认</button><button type="button" data-time="7.42">选标签</button><button type="button" data-time="9.04">查看结果</button></figcaption>
-        </figure>
-          <div class="scene-note"><span>让三张卡片归到同一个项目。</span>
-            <a href="support-zh.html#batch-tags">了解使用方法 ↗</a>
-          </div>
-        </div>
-        <div class="scene" id="demo-batch-delete">
-          <figure class="player">
-          <video width="1440" height="810" controls muted playsinline preload="none"
-            aria-label="批量删除" poster="media/batch-delete-zh.webp" src="media/batch-delete-zh.mp4"></video>
-          <figcaption hidden><span>点选步骤，定格查看</span><button type="button" data-time="3.04">多选</button><button type="button" data-time="5.04">确认</button><button type="button" data-time="6.8">删除按钮</button><button type="button" data-time="9.04">核对张数</button></figcaption>
-        </figure>
-          <div class="scene-note"><span>先核对数量，再清理记录。</span>
-            <a href="support-zh.html#batch-delete">了解使用方法 ↗</a>
-          </div>
-        </div>
+        </section>
       </div>
-      </div>
-    </section>
+    </div>
     <section class="wrap chapter plans" id="plus">
       <div>
         <p class="eyebrow">ClipFlow Plus</p>
         <h2>给常用内容留更多位置。</h2>
-        <p>搜索、组合筛选、图片文字识别和批量操作均可免费使用。</p><p>Plus 提供月付、年付和买断，三种方式包含相同功能。</p>
+        <p>搜索、组合筛选、图片文字识别和批量操作均可免费使用。在设置里，免费版可把历史容量从 50 条调到 200 条，Plus 还可选「不限」。</p><p>Plus 提供月付、年付和买断，三种方式包含相同功能。</p>
         <div class="links"><a href="support-zh.html#compare">看 Plus 功能对比 ↗</a><a href="support-zh.html#capacity">调整历史容量 ↗</a></div>
       </div>
       <table>
