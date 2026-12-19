@@ -121,7 +121,8 @@ td:last-child, thead th:last-child { color: var(--blue); font-weight: 620 }
 .contact h2 { font-size: clamp(30px, 3vw, 45px) }
 footer { padding: 28px 0 38px; border-top: 1px solid var(--line); color: var(--muted); font-size: 13px }
 footer div { flex-wrap: wrap; gap: 12px 25px }
-footer a { color: inherit }
+footer a, #stats-options { color: inherit }
+#stats-options:hover { text-decoration: underline; text-underline-offset: .19em }
 footer div a:last-child { margin-left: auto }
 footer small { display: block; font-size: 12px; margin-top: 14px }
 footer svg { width: .9em; height: .9em; margin-left: 3px }
@@ -229,22 +230,26 @@ details[open] > summary::after { content: "−" }
   *, *::before, *::after { transition: none !important; animation: none !important }
 }
 
-#stats-options { color: var(--blue); cursor: pointer }
 #stats-prompt {
-  position: fixed; z-index: 10; bottom: max(16px, env(safe-area-inset-bottom)); left: 50%;
-  transform: translateX(-50%); width: min(640px, 100% - 28px); border: 1px solid var(--line);
-  background: var(--paper); padding: 16px 18px; border-radius: 20px; display: flex;
-  box-shadow: 0 6px 35px #0002; gap: 16px; align-items: center; font-size: 14px;
+  display: flex; align-items: center; justify-content: space-between; gap: 12px 24px;
+  padding-block: 14px; border-top: 1px solid var(--line); font-size: .875rem;
+  scroll-margin-bottom: 16px;
 }
-#stats-prompt p { font-size: inherit; line-height: 1.5; margin: 0 }
-#stats-prompt div { display: flex; gap: 8px }
+footer #stats-prompt { width: auto; margin-top: 16px; padding-bottom: 0 }
+#stats-prompt p { line-height: 1.55 }
+#stats-prompt a { white-space: nowrap; color: inherit; text-decoration: underline; text-underline-offset: .19em }
+#stats-prompt a:hover { color: var(--ink) }
+#stats-prompt span { display: flex; gap: 10px; flex-shrink: 0 }
 #stats-prompt button {
-  padding: 8px 14px; border-radius: 24px; border: 1px solid var(--line);
-  cursor: pointer; white-space: nowrap; color: var(--blue); font-weight: 550;
+  flex: 1 0 auto; min-height: 36px; padding-inline: 16px; border-radius: 99px;
+  border: 1px solid var(--line); color: var(--ink); font-weight: 500; white-space: nowrap;
 }
-body:has(#stats-prompt:not([hidden])) { padding-bottom: 180px }
-@media(max-width: 615px) {
-  #stats-prompt { display: block }
-  #stats-prompt div { margin-top: 10px }
-  #stats-prompt button { flex: 1; padding-inline: 8px }
+#stats-prompt button:hover, #stats-prompt button[aria-pressed="true"] { border-color: var(--muted) }
+@media (max-width: 760px) {
+  #stats-prompt { flex-direction: column; text-align: center; padding-block: 18px }
+  #stats-prompt span { width: min(100%, 20rem) }
+  #stats-prompt button { padding-inline: 10px }
+}
+@media (max-width: 760px), (pointer: coarse) {
+  #stats-prompt button { min-height: 44px }
 }

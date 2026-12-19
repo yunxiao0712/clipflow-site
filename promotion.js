@@ -8,6 +8,8 @@
   const consentKey = "clipflow-site.stats.v1";
   const prompt = document.querySelector("#stats-prompt");
   const options = document.querySelector("#stats-options");
+  const allow = document.querySelector("#stats-yes");
+  const decline = document.querySelector("#stats-no");
   const storeLinks = [...document.links].filter(a => a.href === config.store);
   const locale = document.documentElement.lang.startsWith("zh") ? "zh" : "en";
   const page = url.pathname.split("/").pop() || "index.html";
@@ -20,7 +22,7 @@
   const tags = valid ? {utm_source:source, utm_medium:entry, utm_campaign:"mac", utm_content:material} : {};
   const target = url.pathname + (valid ? "?" + new URLSearchParams(tags) : "");
   const data = valid ? {channel:source, medium:entry, material} : {channel:"direct"};
-  let enabled = false, recorded = false;
+  let enabled = false, recorded = false, decided = false;
   function send(name, extra = {}) {
     if (!enabled || !config.website) return;
     const payload = {website:config.website, hostname:location.hostname, url:target,
@@ -33,9 +35,23 @@
       body:JSON.stringify({type:"event",payload})
     }).catch(() => {}); // Never delay or block a download when analytics are unavailable.
   }
+  // One inline prompt. Reopen it beside the footer control without jumping to the hero.
+  function showPreferences(editing) {
+    options.ariaExpanded = String(editing);
+    if (editing) options.parentElement.after(prompt);
+    else if (!decided) document.querySelector(".hero").append(prompt);
+    prompt.hidden = decided && !editing;
+    if (editing) {
+      (enabled ? allow : decline).focus({preventScroll:true});
+      prompt.scrollIntoView({block:"nearest"});
+    }
+  }
   function apply(choice) {
     enabled = choice === "yes";
-    prompt.hidden = choice === "yes" || choice === "no";
+    decided = enabled || choice === "no";
+    allow.ariaPressed = decided ? String(enabled) : null;
+    decline.ariaPressed = decided ? String(!enabled) : null;
+    showPreferences(false);
     for (const a of storeLinks) {
       a.referrerPolicy = enabled ? "strict-origin" : "no-referrer";
       a.href = enabled && valid && config.apple[source] ? config.apple[source] : config.store;
@@ -51,12 +67,13 @@
   }
   function choose(value) {
     try { localStorage.setItem(consentKey,value); } catch { /* one page only */ }
+    if (options.ariaExpanded === "true") options.focus({preventScroll:true});
     apply(value);
   }
   options.hidden = false;
-  options.onclick = () => { prompt.hidden = false; document.querySelector("#stats-no").focus(); };
-  document.querySelector("#stats-no").onclick = () => choose("no");
-  document.querySelector("#stats-yes").onclick = () => choose("yes");
+  options.onclick = () => showPreferences(options.ariaExpanded !== "true");
+  decline.onclick = () => choose("no");
+  allow.onclick = () => choose("yes");
   addEventListener("storage", e => { if (!e.key || e.key === consentKey) apply(read()); });
   addEventListener("pageshow", e => { if (e.persisted) apply(read()); });
   // Carry only known public campaign values through help, language and privacy links.

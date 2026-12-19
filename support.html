@@ -8,12 +8,12 @@
   <title>Help &amp; Support · ClipFlow</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <script src="site.js?v=9e3480b49257"></script>
-  <script defer src="promotion.js?v=77532bf2294b"></script>
+  <script defer src="promotion.js?v=df18beb3c163"></script>
   <meta property="og:title" content="Help &amp; Support · ClipFlow">
   <meta property="og:description" content="ClipFlow — Help &amp; Support">
   <meta property="og:image" content="https://yunxiao0712.github.io/clipflow-site/media/cover-en.jpg">
   <link rel="canonical" href="https://yunxiao0712.github.io/clipflow-site/support.html">
-  <link rel="stylesheet" href="style.css?v=34fb6e4ab294">
+  <link rel="stylesheet" href="style.css?v=036b32becdf3">
   <link rel="stylesheet" href="support/support.css?v=764f36833de4">
   <script defer src="support/support.js?v=b32514fe94fa"></script>
 </head>
@@ -333,17 +333,17 @@
       <a href="privacy.html">Privacy Policy</a>
       <a href="support.html#contact">Contact support</a>
       <a href="https://apps.apple.com/app/id6826101787">View on the Mac App Store<svg aria-hidden="true"><use href="#arrow"/></svg></a>
-      <button id="stats-options" hidden type="button">Website analytics preferences</button>
+      <button id="stats-options" hidden type="button" aria-controls="stats-prompt" aria-expanded="false">Website analytics preferences</button>
       <a href="#top">Back to top ↑</a>
     </div>
+    <aside id="stats-prompt" class="wrap" hidden aria-label="Website analytics preferences">
+      <p>Allow Umami (US) to measure visits and clicks and Apple to measure campaign results? <a href="privacy.html#analytics">Privacy Policy</a></p>
+      <span>
+        <button type="button" id="stats-no">Decline</button>
+        <button type="button" id="stats-yes">Allow analytics</button>
+      </span>
+    </aside>
     <small>This website uses GitHub Pages hosting. Request metadata is handled under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</small>
   </footer>
-  <aside id="stats-prompt" hidden aria-label="Website analytics preferences">
-    <p>Allow Umami (US) to measure visits and clicks and Apple to measure campaigns? We exclude clipboard and search text. Change this in the footer. <a href="privacy.html#analytics">Privacy Policy</a></p>
-    <div>
-      <button type="button" id="stats-no">Decline</button>
-      <button type="button" id="stats-yes">Allow analytics</button>
-    </div>
-  </aside>
 </body>
 </html>
