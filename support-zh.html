@@ -8,11 +8,12 @@
   <title>帮助与支持 · ClipFlow</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <script src="site.js?v=9e3480b49257"></script>
+  <script defer src="promotion.js?v=6f7d5616bac8"></script>
   <meta property="og:title" content="帮助与支持 · ClipFlow">
   <meta property="og:description" content="ClipFlow — 帮助与支持">
   <meta property="og:image" content="https://yunxiao0712.github.io/clipflow-site/media/cover-zh.jpg">
   <link rel="canonical" href="https://yunxiao0712.github.io/clipflow-site/support-zh.html">
-  <link rel="stylesheet" href="style.css?v=cbe61fd966c5">
+  <link rel="stylesheet" href="style.css?v=34fb6e4ab294">
   <link rel="stylesheet" href="support/support.css?v=764f36833de4">
   <script defer src="support/support.js?v=b32514fe94fa"></script>
 </head>
@@ -332,9 +333,17 @@
       <a href="privacy-zh.html">隐私政策</a>
       <a href="support-zh.html#contact">联系支持</a>
       <a href="https://apps.apple.com/app/id6826101787">在 Mac App Store 查看<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <button id="stats-options" hidden type="button">网站统计偏好</button>
       <a href="#top">回到顶部 ↑</a>
     </div>
     <small>本网站使用 GitHub Pages 托管。访问请求信息的处理参见 <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</small>
   </footer>
+  <aside id="stats-prompt" hidden aria-label="网站统计偏好">
+    <p>允许使用 Umami（美国）统计访问和点击，并通过 Apple 衡量推广效果吗？不读取剪贴板或搜索词。可在页脚更改。 <a href="privacy-zh.html#analytics">隐私政策</a></p>
+    <div>
+      <button type="button" id="stats-no">不允许</button>
+      <button type="button" id="stats-yes">允许统计</button>
+    </div>
+  </aside>
 </body>
 </html>

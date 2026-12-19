@@ -228,3 +228,23 @@ details[open] > summary::after { content: "−" }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important }
 }
+
+#stats-options { color: var(--blue); cursor: pointer }
+#stats-prompt {
+  position: fixed; z-index: 10; bottom: max(16px, env(safe-area-inset-bottom)); left: 50%;
+  transform: translateX(-50%); width: min(640px, 100% - 28px); border: 1px solid var(--line);
+  background: var(--paper); padding: 16px 18px; border-radius: 20px; display: flex;
+  box-shadow: 0 6px 35px #0002; gap: 16px; align-items: center; font-size: 14px;
+}
+#stats-prompt p { font-size: inherit; line-height: 1.5; margin: 0 }
+#stats-prompt div { display: flex; gap: 8px }
+#stats-prompt button {
+  padding: 8px 14px; border-radius: 24px; border: 1px solid var(--line);
+  cursor: pointer; white-space: nowrap; color: var(--blue); font-weight: 550;
+}
+body:has(#stats-prompt:not([hidden])) { padding-bottom: 180px }
+@media(max-width: 615px) {
+  #stats-prompt { display: block }
+  #stats-prompt div { margin-top: 10px }
+  #stats-prompt button { flex: 1; padding-inline: 8px }
+}

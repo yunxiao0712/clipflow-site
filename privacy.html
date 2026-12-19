@@ -8,11 +8,12 @@
   <title>Privacy Policy · ClipFlow</title>
   <link rel="icon" type="image/png" href="favicon.png">
   <script src="site.js?v=9e3480b49257"></script>
+  <script defer src="promotion.js?v=6f7d5616bac8"></script>
   <meta property="og:title" content="Privacy Policy · ClipFlow">
   <meta property="og:description" content="ClipFlow — Privacy Policy">
   <meta property="og:image" content="https://yunxiao0712.github.io/clipflow-site/media/cover-en.jpg">
   <link rel="canonical" href="https://yunxiao0712.github.io/clipflow-site/privacy.html">
-  <link rel="stylesheet" href="style.css?v=cbe61fd966c5">
+  <link rel="stylesheet" href="style.css?v=34fb6e4ab294">
 
 </head>
 <body id="top" class="privacy">
@@ -78,6 +79,7 @@
           <li><a href="#deletion">Your choices and deletion</a></li>
           <li><a href="#sensitive">Sensitive information</a></li>
           <li><a href="#support">Support and policy changes</a></li>
+          <li><a href="#analytics">Website analytics preferences</a></li>
         </ol>
       </nav>
       <div class="policy">
@@ -121,6 +123,10 @@
           <h2><span aria-hidden="true">10</span>Support and policy changes</h2>
           <p>If you contact support, information you choose to send, such as your email address, issue description and redacted attachments, is used to respond. Do not send private clipboard history, credentials, identity documents or payment details. The public publisher name is WANG JIACHEN. This policy describes the version with Plus and optional iCloud sync; availability depends on the published app version. Material changes to data processing will be reflected in an updated policy and, where needed, an in-app notice before the affected feature is enabled.</p>
         </section>
+        <section id="analytics">
+          <h2><span aria-hidden="true">11</span>Website analytics preferences</h2>
+          <p>Updated December 19, 2026. Website analytics are separate from the Mac app. When analytics are available, you can opt in or out in the footer. Only with your permission will the site send Umami Cloud the page, page language, campaign channel, creative ID, link or QR entry, demo progress, feature selections and download clicks. The site uses the US region. Network requests include your IP address and browser information. The free plan retains statistics for six months. We exclude clipboard contents, search text, arbitrary URL parameters and account details. With your permission, download links from promotions can include an Apple campaign tag. Apple reports aggregate product page views and downloads by channel. This browser remembers your choice. Declining leaves all features available. Withdrawing stops future measurement. Apple&amp;#x27;s own privacy policy applies when you visit the App Store.</p>
+        </section>
         <p class="email">Contact support · <a href="mailto:yunxiao0712@outlook.com">yunxiao0712@outlook.com</a></p>
       </div>
     </div>
@@ -133,9 +139,17 @@
       <a href="privacy.html">Privacy Policy</a>
       <a href="support.html#contact">Contact support</a>
       <a href="https://apps.apple.com/app/id6826101787">View on the Mac App Store<svg aria-hidden="true"><use href="#arrow"/></svg></a>
+      <button id="stats-options" hidden type="button">Website analytics preferences</button>
       <a href="#top">Back to top ↑</a>
     </div>
     <small>This website uses GitHub Pages hosting. Request metadata is handled under the <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>.</small>
   </footer>
+  <aside id="stats-prompt" hidden aria-label="Website analytics preferences">
+    <p>Allow Umami (US) to measure visits and clicks and Apple to measure campaigns? We exclude clipboard and search text. Change this in the footer. <a href="privacy.html#analytics">Privacy Policy</a></p>
+    <div>
+      <button type="button" id="stats-no">Decline</button>
+      <button type="button" id="stats-yes">Allow analytics</button>
+    </div>
+  </aside>
 </body>
 </html>
