@@ -5,7 +5,10 @@
   if (location.origin !== "https://yunxiao0712.github.io" ||
       !/^\/clipflow-site\/(?:(?:index|support|privacy)(?:-zh)?\.html)?$/.test(location.pathname)) return;
   const url = new URL(location.href);
-  const consentKey = "clipflow-site.stats.v1";
+  const legacyKey = "clipflow-site.stats.v1"; // The former prompt covered both services.
+  const consentKey = "clipflow-site.umami.v1";
+  const appleKey = "clipflow-site.apple.v1";
+  const appleChoice = document.querySelector("#apple-campaigns");
   const prompt = document.querySelector("#stats-prompt");
   const options = document.querySelector("#stats-options");
   const allow = document.querySelector("#stats-yes");
@@ -40,42 +43,69 @@
     options.ariaExpanded = String(editing);
     if (editing) options.parentElement.after(prompt);
     else if (!decided) document.querySelector(".hero").append(prompt);
-    prompt.hidden = decided && !editing;
+    prompt.hidden = !config.website || (decided && !editing);
     if (editing) {
       (enabled ? allow : decline).focus({preventScroll:true});
       prompt.scrollIntoView({block:"nearest"});
     }
   }
-  function apply(choice) {
+  function applyApple(choice) {
+    const useCampaign = choice !== "no";
+    if (appleChoice) {
+      appleChoice.checked = useCampaign;
+      appleChoice.parentElement.hidden = false;
+    }
+    // The fixed App Store URL carries only the platform, never the landing URL or creative.
+    const destination = (useCampaign && valid && config.apple?.[source]) || config.store;
+    for (const a of storeLinks) {
+      a.referrerPolicy = "no-referrer";
+      a.href = destination;
+    }
+  }
+  function applyUmami(choice) {
     enabled = choice === "yes";
     decided = enabled || choice === "no";
     allow.ariaPressed = decided ? String(enabled) : null;
     decline.ariaPressed = decided ? String(!enabled) : null;
     showPreferences(false);
-    for (const a of storeLinks) {
-      a.referrerPolicy = enabled ? "strict-origin" : "no-referrer";
-      a.href = enabled && valid && config.apple[source] ? config.apple[source] : config.store;
-    }
     if (enabled && !recorded) {
       recorded = true;
       send();
       if (valid && page.startsWith("index")) send("campaign-entry");
     }
   }
-  function read() {
-    try { return localStorage.getItem(consentKey); } catch { return null; }
+  function read(key) {
+    try { return localStorage.getItem(key); } catch { return null; }
   }
-  function choose(value) {
-    try { localStorage.setItem(consentKey,value); } catch { /* one page only */ }
+  function restore() {
+    const legacy = read(legacyKey);
+    applyApple(read(appleKey) ?? legacy);
+    applyUmami(read(consentKey) ?? legacy);
+  }
+  function chooseUmami(value) {
+    try {
+      localStorage.setItem(consentKey,value);
+      // Stop an older tab from continuing to send events after withdrawal.
+      if (value === "no" && read(legacyKey) === "yes") localStorage.removeItem(legacyKey);
+    } catch { /* one page only */ }
     if (options.ariaExpanded === "true") options.focus({preventScroll:true});
-    apply(value);
+    applyUmami(value);
   }
-  options.hidden = false;
+  if (appleChoice) appleChoice.onchange = () => {
+    const value = appleChoice.checked ? "yes" : "no";
+    try { localStorage.setItem(appleKey,value); } catch { /* one page only */ }
+    applyApple(value);
+  };
+  options.hidden = !config.website;
   options.onclick = () => showPreferences(options.ariaExpanded !== "true");
-  decline.onclick = () => choose("no");
-  allow.onclick = () => choose("yes");
-  addEventListener("storage", e => { if (!e.key || e.key === consentKey) apply(read()); });
-  addEventListener("pageshow", e => { if (e.persisted) apply(read()); });
+  decline.onclick = () => chooseUmami("no");
+  allow.onclick = () => chooseUmami("yes");
+  addEventListener("storage", e => {
+    if (e.key === appleKey) applyApple(read(appleKey) ?? read(legacyKey));
+    else if (e.key === consentKey) applyUmami(read(consentKey) ?? read(legacyKey));
+    else if (!e.key || e.key === legacyKey) restore();
+  });
+  addEventListener("pageshow", e => { if (e.persisted) restore(); });
   // Carry only known public campaign values through help, language and privacy links.
   // Avoid changing same-document anchors or making a later direct visit look like an ad.
   if (valid) {
@@ -85,7 +115,7 @@
       a.search = carry.toString();
     }
   }
-  apply(read());
+  restore();
   const chosen = new WeakSet();
   function click(event) {
     const a = event.target.closest("a,button,summary,video");
